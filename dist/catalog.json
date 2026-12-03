@@ -223,7 +223,7 @@
       "Moodle GIFT / CSV export"
     ],
     "runs_code": false,
-    "maturity": "tested-at-origin",
+    "maturity": "tried-elsewhere",
     "tested_in": {
       "claude": "works",
       "chatgpt": "works",
@@ -234,7 +234,7 @@
     "used_at": [
       "weizmann"
     ],
-    "evidence": "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026. Used in preparation or a trial at George Washington University with ChatGPT, as reported in issue #18.",
+    "evidence": "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026. Used in a trial, output used as-is, at George Washington University with ChatGPT, as reported in issue #18.",
     "frameworks": [
       "Item-writing principles (cf. NBME guide)"
     ],

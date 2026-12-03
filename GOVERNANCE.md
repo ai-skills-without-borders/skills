@@ -15,10 +15,11 @@ Every skill card has a `maturity` field. It describes evidence, not opinion.
 
 | Level | Meaning | Required evidence |
 |---|---|---|
-| `draft` | Written or generalized, not yet used with real teaching in this form | Passes `tools/build.py` validation |
-| `tested-at-origin` | Used for real teaching at the origin institution | An `evidence` line on the card, shown on the skill page: where it was used, who tested it, in which tools, and when |
-| `tested-elsewhere` | Used successfully at one or more other institutions | At least one usage report from another institution |
-| `reviewed` | Tested elsewhere **and** independently reviewed | A completed review checklist by a reviewer from another institution |
+| `draft` | Written or generalized, not yet used in this form | Passes `tools/build.py` validation |
+| `tested-at-origin` | Its output used at the origin institution (teaching, preparation or a trial) | An `evidence` line on the card, shown on the skill page: where it was used, who tested it, in which tools, and when |
+| `tried-elsewhere` | Its output used at another institution in a trial or while preparing teaching | A usage report from another institution saying the output was used, as-is or after edits |
+| `reviewed` | Tried elsewhere **and** independently reviewed | A completed review checklist by a reviewer from another institution |
+| `used-elsewhere` | Top level: its output used in real teaching, with learners, at another institution | A usage report from another institution saying so (it need not have been reviewed first) |
 
 A skill moves up only with the evidence attached (linked in `used_at` or `reviewers`). It moves down if a tool change breaks it — set `tested_in.<tool>: broken` and open an issue.
 
@@ -38,7 +39,7 @@ A skill moves up only with the evidence attached (linked in `used_at` or `review
 | `audience`, `inputs`, `outputs` | Who it's for in more detail, what it needs, what it produces |
 | `runs_code` | Whether any step runs scripts |
 | `maturity`, `tested_in`, `last_tested`, `evidence` | Evidence (see above). `evidence` is one plain sentence saying how the claims were established |
-| `used_at` | Institution ids from `community/contributors.yaml` where the skill was used for real teaching |
+| `used_at` | Institution ids from `community/contributors.yaml` where the skill was used and that agreed to be listed |
 | `frameworks` | Frameworks it works with |
 | `origin_institution`, `derived_from` | Where it came from |
 | `maintainers`, `reviewers` | People, each written as `Name (Institution)` |
@@ -94,7 +95,7 @@ Releases are tagged `vYEAR.MONTH` (e.g. `v2026.12`). Each release is archived on
 Every new or edited issue is read by the intake automation (`.github/workflows/intake.yml`):
 
 - **It checks what the issue is from its content**, not only from the form it came through, and corrects the label, telling the contributor why. Blank issues are switched off, so every submission starts from a form.
-- **A usage report updates the skill by itself**: the reporting institution is added to `used_at`, the tool to `tested_in`, a sentence with a link to the report to `evidence`, and the maturity level moves up when the form says the skill's output was used in real teaching (Draft to Tested at origin at the skill's own institution; to Tested elsewhere at another). Reviewed is never set automatically. A report written without the form changes nothing; the contributor is asked to send it through the form, because free text can't say for sure whether the skill's own output reached learners.
+- **A usage report updates the skill by itself**: the reporting institution is added to `used_at`, the tool to `tested_in`, a sentence with a link to the report to `evidence`, and the maturity level moves up when the form says the skill's output was used, as-is or after edits, (at the skill's own institution, to Tested at origin; at another, to Tried elsewhere after a trial or preparation, or to Used elsewhere after real teaching with learners). A report saying the output was not used never moves it. Reviewed is never set automatically. A report written without the form changes nothing; the contributor is asked to send it through the form, because free text can't say for sure whether the skill's own output was used.
 - **Known contributors' reports are published at once**; reports from first-time contributors open a pull request for one maintainer's approval, as new skills do.
 - **The skill lists in the forms follow the library**: every build updates them, so contributors pick a skill instead of typing its name.
 

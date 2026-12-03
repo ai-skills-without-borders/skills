@@ -41,7 +41,7 @@ DIST = ROOT / "dist"
 DOCS = ROOT / "docs"
 
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-MATURITY = ["draft", "tested-at-origin", "tested-elsewhere", "reviewed"]
+MATURITY = ["draft", "tested-at-origin", "tried-elsewhere", "reviewed", "used-elsewhere"]
 TOOL_STATES = {"untested", "works", "works-with-limits", "broken"}
 CARD_REQUIRED = ["name", "title", "version", "summary", "tasks", "users", "audience", "inputs", "outputs",
                  "runs_code", "maturity", "tested_in", "maintainers", "license"]
@@ -121,8 +121,8 @@ def validate():
         has_scripts = (d / "scripts").exists() and any((d / "scripts").glob("*.py"))
         if has_scripts != bool(card.get("runs_code")):
             errors.append(f"{tag} card.yaml runs_code={card.get('runs_code')} but scripts/ {'exists' if has_scripts else 'is empty'}")
-        if card.get("maturity") in ("tested-elsewhere", "reviewed") and not card.get("used_at"):
-            errors.append(f"{tag} maturity '{card['maturity']}' needs evidence in used_at")
+        if card.get("maturity") in ("tried-elsewhere", "reviewed", "used-elsewhere") and not (card.get("used_at") or reports.for_skill(card["name"])):
+            errors.append(f"{tag} maturity '{card['maturity']}' needs evidence: used_at or a usage report")
         if card.get("maturity") != "draft" and not card.get("evidence"):
             errors.append(f"{tag} maturity '{card['maturity']}' needs an evidence line: where it was used and how it was tested")
         if any(v in ("works", "works-with-limits", "broken") for v in (card.get("tested_in") or {}).values()) and not card.get("evidence"):
@@ -208,7 +208,7 @@ def update_readme(cards, cfg):
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     label = {"draft": "draft", "tested-at-origin": "tested at origin",
-             "tested-elsewhere": "tested elsewhere", "reviewed": "reviewed"}
+             "tried-elsewhere": "tried elsewhere", "reviewed": "reviewed", "used-elsewhere": "used elsewhere"}
     rows = ["| Skill | What it does | Runs code | Maturity |", "|---|---|---|---|"]
     for c in sorted(cards, key=lambda c: (not c.get("starter"), c["name"])):
         rows.append(f"| [{c['name']}](skills/{c['name']}) | {c['summary']} | "

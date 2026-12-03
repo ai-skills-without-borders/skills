@@ -396,7 +396,7 @@ guides:
       credited. Draft means only its author has tested it.
   - title: It grows with use
     text: Ask colleagues to use it and send a usage report. Each report from another institution moves it up, towards
-      Tested elsewhere and Reviewed.
+      Tried elsewhere and Used elsewhere.
 troubleshooting:
 - problem: The assistant ignores one of my steps.
   fix: Number the steps and make each one a single action. Move the ignored step earlier, or state it as a rule

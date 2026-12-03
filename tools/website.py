@@ -35,14 +35,14 @@ DOCS = ROOT / "docs"
 
 NAV = [("start.html", "Start here"), ("skills.html", "Skills"), ("pedagogy.html", "Pedagogy"),
        ("quality.html", "Quality"), ("contribute.html", "Contribute"), ("workshops.html", "Workshops"), ("community.html", "Community"), ("about.html", "About")]
-LADDER = ["draft", "tested-at-origin", "tested-elsewhere", "reviewed"]
+LADDER = ["draft", "tested-at-origin", "tried-elsewhere", "reviewed", "used-elsewhere"]
 LABEL = {"draft": "Draft", "tested-at-origin": "Tested at origin",
-         "tested-elsewhere": "Tested elsewhere", "reviewed": "Reviewed"}
+         "tried-elsewhere": "Tried elsewhere", "reviewed": "Reviewed", "used-elsewhere": "Used elsewhere"}
 TOOLNAME = {"claude": "Claude", "chatgpt": "ChatGPT", "gemini": "Gemini", "copilot": "Copilot"}
 STATE = {"untested": "not yet tested", "works": "works", "works-with-limits": "works, with limits", "broken": "broken"}
 
 EFFORT = [
-    ("Send a usage report", "five minutes, after real teaching", "#quick"),
+    ("Send a usage report", "five minutes, after using a skill", "#quick"),
     ("Suggest a change or review a skill", "one real task", "#quick"),
     ("Edit a skill directly", "in your browser, no Git", "#edit"),
     ("Create an institutional variant", "the skill, fitted to your institution", "#adapt"),
@@ -309,7 +309,7 @@ def status_table(cards):
         sym = {"works": "✓", "works-with-limits": "◐", "broken": "✕", "untested": "○"}
         tested = " ".join(f'<span class="tchip {s}" title="{e(STATE.get(s, s))}">{sym.get(s, "○")} {e(TOOLNAME.get(t, t))}</span>'
                           for t, s in (c.get("tested_in") or {}).items())
-        rows.append(f'<tr><td><a href="skills/{e(c["name"])}.html">{e(c["title"])}</a></td><td><span class="mini-ladder">{"".join('<i class="on"></i>' if i <= LADDER.index(c["maturity"]) else "<i></i>" for i in range(4))}</span>{LABEL[c["maturity"]]}</td>'
+        rows.append(f'<tr><td><a href="skills/{e(c["name"])}.html">{e(c["title"])}</a></td><td><span class="mini-ladder">{"".join('<i class="on"></i>' if i <= LADDER.index(c["maturity"]) else "<i></i>" for i in range(len(LADDER)))}</span>{LABEL[c["maturity"]]}</td>'
                     f'<td class="hide-m">{tested}</td><td>{len(c.get("used_at") or [])}</td><td>{len(c.get("reviewers") or [])}</td></tr>')
     legend = '<p class="sub" style="margin-top:10px">✓ works · ◐ works with limits · ✕ broken · ○ not yet tested</p>'
     return ('<table class="status"><thead><tr><th>Skill</th><th>Maturity</th><th class="hide-m">Tested in</th>'
