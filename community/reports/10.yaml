@@ -1,0 +1,18 @@
+issue: 10
+date: '2026-11-15'
+skill: clinical-integration-notebooks
+institution: weizmann
+person: Amit Shraga
+text: '**Where:** "Computational Molecular Biology of The Cell" course, Gutwirth MD-PhD School, Weizmann Institute of Science. Used with two consecutive cohorts.
+
+
+  **What:** Students learn research methods one session at a time. In recurring 3.5-hour clinical integration tasks they apply those methods together to a real NEJM case. Groups of 4-5 students work for 2.5 h: read, choose methods, combine them into one investigation plan, rehearse. Then 5 selected students each give a 7-min presentation on one method, followed by 5 min of Q&A to the 5 students as a panel. Students don''t diagnose the patient. They propose how a physician-scientist would investigate the mechanism.
+
+
+  **How we use the skill:** Faculty provide the course assignments and the task dates. The skill maps which methods were taught before each date and finds a recent NEJM Case Record that uses at least 2 taught methods, at least 1 of them new. It then writes a lay-language handout that hides the diagnosis and builds the student HTML page plus an instructor key. A faculty member checks the diagnosis, method fit, spoilers and accuracy before anything reaches students.
+
+
+  **Example:** Task 1 (29 Oct 2026) used NEJM Case 9-2026: a 12-year-old girl with very low blood sugar, her own insulin switched off, and a large abdominal mass. Session focus: how a molecule that is not insulin could act like insulin, and how to prove it.
+
+
+  **Lessons:** Finding a case is the slow step, because NEJM limits automated access. The no-spoilers check must stay manual. A fixed template keeps students focused on the case.'

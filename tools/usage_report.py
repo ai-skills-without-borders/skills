@@ -11,6 +11,7 @@ From the report it sets:
                Reviewed is never set automatically.
   evidence     one more sentence, linking the report
   last_tested  the month of the report
+  reports      the full report, kept in community/reports/<issue>.yaml for the skill page
 and adds a usage-report contribution. Prints a short summary for the issue comment as its last lines.
 Exits with status 2 when it can't tell the skill or the institution, so a person can help.
 """
@@ -26,6 +27,7 @@ import issue_to_skill as its
 import issue_triage
 import forms
 import community
+import reports
 
 ROOT = Path(__file__).resolve().parent.parent
 LADDER = ["draft", "tested-at-origin", "tested-elsewhere", "reviewed"]
@@ -154,6 +156,11 @@ def main():
                          "maturity_from": level if card.get("maturity") != level else None,
                          "last_tested_from": "never" if not last_before else (str(last_before) if str(last_before) != a.date[:7] else None),
                          "sentence": sentence if any("evidence" in c for c in changes) else None})
+
+    # The full report, shown on the skill page (name and role only with consent).
+    if not reports.path(a.issue).exists():
+        reports.save(reports.from_form(get, a.issue, a.date, skill, inst))
+        changes.append("added the full report to the skill page")
 
     link = f"https://github.com/ai-skills-without-borders/skills/issues/{a.issue}"
     if not any(c.get("link") == link for c in rec.get("contributions") or []):

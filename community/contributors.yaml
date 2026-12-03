@@ -46,8 +46,9 @@ institutions:
   george-washington:
     name: "George Washington University"
     country: US
-    lat: 44.1
-    lon: -107.68
+    city: Washington, DC
+    lat: 38.90
+    lon: -77.05
 
 contributions:
   - date: 2026-11-09

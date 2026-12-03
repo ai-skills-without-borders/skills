@@ -836,3 +836,13 @@ details.more > summary { cursor: pointer; font-weight: 700; }
 .inst-zip { margin: 8px 0 0; font-weight: 600; }
 .inst-note { margin: 8px 0 0; }
 .inst-src { margin: 10px 0 0; font-size: .86rem; color: var(--ink-soft); }
+
+/* Usage reports on a skill page */
+.report { border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; margin: 12px 0; background: var(--white); }
+.report:target { border-color: var(--sage); box-shadow: 0 0 0 3px color-mix(in srgb, var(--marker) 60%, transparent); }
+.report h3 { margin: 0 0 2px; font-size: 1rem; }
+.report .r-meta { margin: 0 0 8px; color: var(--ink-soft); font-size: .86rem; }
+.report dl { margin: 0; }
+.report dt { color: var(--ink-soft); font-size: .82rem; font-weight: 700; margin-top: 8px; }
+.report dd { margin: 2px 0 0; }
+.report dd p { margin: 0 0 6px; }
