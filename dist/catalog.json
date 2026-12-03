@@ -888,11 +888,11 @@
       "gemini": "works",
       "copilot": "untested"
     },
-    "last_tested": "2026-09",
+    "last_tested": "2026-12",
     "used_at": [
       "weizmann"
     ],
-    "evidence": "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026.",
+    "evidence": "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026. Used while preparing teaching at The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science with Claude, as reported in issue #21.",
     "frameworks": [],
     "origin_institution": "The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science",
     "derived_from": "Reading generator used in the Weizmann MD-PhD program",

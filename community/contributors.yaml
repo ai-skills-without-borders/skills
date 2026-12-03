@@ -173,3 +173,9 @@ contributions:
     institution: george-washington
     skill: exam-question-writer
     link: https://github.com/ai-skills-without-borders/skills/issues/18
+  - date: 2026-12-03
+    type: usage-report
+    institution: weizmann
+    skill: reading-material-generator
+    person: "Amit Shraga"
+    link: https://github.com/ai-skills-without-borders/skills/issues/21
