@@ -230,11 +230,11 @@
       "gemini": "works",
       "copilot": "untested"
     },
-    "last_tested": "2026-09",
+    "last_tested": "2026-12",
     "used_at": [
       "weizmann"
     ],
-    "evidence": "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026.",
+    "evidence": "Used in teaching at the Weizmann Institute's Gutwirth Medical School. Tested by the author in Claude, ChatGPT and Gemini, September 2026. Used in preparation or a trial at George Washington University with ChatGPT, as reported in issue #18.",
     "frameworks": [
       "Item-writing principles (cf. NBME guide)"
     ],

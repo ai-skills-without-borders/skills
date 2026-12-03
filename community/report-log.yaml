@@ -1,2 +1,7 @@
 # What each automatic usage report changed; read by tools/withdraw_report.py.
-{}
+18:
+  added_institution: george-washington
+  institution: george-washington
+  last_tested_from: 2026-09
+  sentence: 'Used in preparation or a trial at George Washington University with ChatGPT, as reported in issue #18.'
+  skill: exam-question-writer

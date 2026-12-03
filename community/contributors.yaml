@@ -43,6 +43,12 @@ institutions:
     lon: -73.95
     founding: true
 
+  george-washington:
+    name: "George Washington University"
+    country: US
+    lat: 44.1
+    lon: -107.68
+
 contributions:
   - date: 2026-11-09
     type: skill
@@ -161,3 +167,8 @@ contributions:
     institution: weizmann
     skill: integrative-jigsaw-builder
     link: https://github.com/ai-skills-without-borders/skills/tree/main/skills/integrative-jigsaw-builder
+  - date: 2026-12-03
+    type: usage-report
+    institution: george-washington
+    skill: exam-question-writer
+    link: https://github.com/ai-skills-without-borders/skills/issues/18
