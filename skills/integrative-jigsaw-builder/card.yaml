@@ -2,7 +2,7 @@
 name: integrative-jigsaw-builder
 title: Integrative Jigsaw Builder
 version: 0.1.0
-summary: Designs a complete, ready-to-run integrative jigsaw activity from any source material (textbook chapter, one or more journal papers, review, case, dataset).
+summary: Designs a ready-to-run integrative jigsaw activity from any source material, building from an authentic challenge to the expert topics.
 tasks:
 - Build a jigsaw activity from this chapter
 - Turn these papers into a jigsaw / peer-teaching session
@@ -12,26 +12,34 @@ tasks:
 users:
 - educators
 audience:
-- Educators
+- Course directors and session designers
+- Facilitators
 inputs:
-- 'Required: the source material'
+- Source material (chapter, papers, case or dataset)
+- Learner level and prior knowledge
+- 'Optional: class size, session length, angle, time slot'
 outputs:
-- 'One package: material inventory and assumptions'
+- Facilitator overview with removal test and model answer
+- Topic cards, guiding questions and student handout
+- Timetable, home-group plan and pre-run checklist
+- IKI rubric and feedback questionnaire
 runs_code: false
 maturity: draft
 tested_in:
-  claude: works
+  claude: untested
   chatgpt: untested
   gemini: untested
   copilot: untested
 last_tested: null
 used_at: []
-evidence: 'Tested in Claude by the author, as reported in the submission (issue #16).'
-frameworks: []
-origin_institution: Weizmann Institute of Science (Gutwirth Medical School)
+evidence: "Draft written in Claude from the school's jigsaw design guide, after a first jigsaw run on 2 December 2026; the skill itself is not yet tested in teaching."
+frameworks:
+- Jigsaw design principles (Kidron & Kali, 2015; Aronson, 1978)
+- IKI knowledge-integration rubric (Linn et al., 2018)
+origin_institution: The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science
 derived_from: New skill
 maintainers:
-- Contributor (Weizmann Institute of Science (Gutwirth Medical School))
+- Contributor (The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science)
 reviewers: []
 license: CC-BY-4.0
 starter: false
