@@ -26,6 +26,7 @@ import visuals
 import workshops
 import install
 import forms
+import reports
 import workshop_pptx
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -271,7 +272,11 @@ def skill_page(c, cfg, variants):
     names = [insts[u]["name"] if u in insts else str(u) for u in used]
     used_at = ("Used at: " + e("; ".join(names))) if used else "No usage reports yet. Be the first to send one."
     if c.get("evidence"):
-        used_at = f'<b>How we know:</b> {e(c["evidence"])}<br>' + used_at
+        # "issue #N" points to the full report on this page when there is one, else to the issue.
+        have = {r["issue"] for r in reports.for_skill(c["name"])}
+        ev = re.sub(r"issue #(\d+)", lambda m: (f'<a href="#report-{m.group(1)}">report #{m.group(1)}</a>' if int(m.group(1)) in have
+                    else f'<a href="{gh}/issues/{m.group(1)}">issue #{m.group(1)}</a>'), e(c["evidence"]))
+        used_at = f'<b>How we know:</b> {ev}<br>' + used_at
     revs = c.get("reviewers") or []
     reviewers = ("Reviewed by: " + e(", ".join(map(str, revs)))) if revs else "Not yet reviewed by another institution."
     if variants:
@@ -293,7 +298,7 @@ def skill_page(c, cfg, variants):
                  "TASKS": li(c.get("tasks")), "INPUTS": li(c.get("inputs")), "OUTPUTS": li(c.get("outputs")),
                  "PEDAGOGY": ped, "VARIANTS": vhtml, "ORIGIN": origin, "FRAMEWORKS": frameworks,
                  "ZIP": e(c["zip"]), "ZIP_FLAT": e(c["zip_flat"]), "PASTE": e(c["paste"]), "PASTE_NOTE": paste_note(c), "REPORT_SKILL": urllib.parse.quote(forms.skill_option(c)), "TESTED": tested, "USED_AT": used_at,
-                 "REVIEWERS": reviewers, "NAME": e(c["name"]), "ICON": visuals.icon(c["name"], 36)}.items():
+                 "REVIEWERS": reviewers, "REPORTS": reports.html_block(c["name"], insts, cfg["repo"]), "NAME": e(c["name"]), "ICON": visuals.icon(c["name"], 36)}.items():
         content = content.replace("{{" + k + "}}", v)
     return layout(cfg, f"{c['title']} — {cfg['library_name']}", c["summary"], content, "skills.html", root="../", path=f"skills/{c['name']}.html")
 

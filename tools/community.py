@@ -321,6 +321,9 @@ def recent_html(titles, limit=12):
             head = e(c.get("note") or what)
         who = f'{e(c["person"])}, ' if c.get("person") else ""
         link = f' <a href="{e(c["link"])}">Details</a>' if c.get("link") else ""
+        m = re.search(r"/issues/(\d+)$", c.get("link") or "")
+        if c["type"] == "usage-report" and m and c.get("skill") and (ROOT / "community" / "reports" / f"{m.group(1)}.yaml").exists():
+            link = f' <a href="skills/{e(c["skill"])}.html#report-{m.group(1)}">Read the report</a>'
         rows.append(f'<li><time datetime="{c["date"]}">{c["date"]:%d %b %Y}</time>'
                     f'<span class="r-type" style="--c:{TYPES[c["type"]][1]}">{what}</span>'
                     f'<span class="r-body"><span class="r-head">{head}{link}</span>'

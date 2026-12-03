@@ -28,6 +28,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import community  # noqa: E402
 import principles  # noqa: E402
+import reports  # noqa: E402
 import workshops  # noqa: E402
 import install  # noqa: E402
 import forms  # noqa: E402
@@ -229,7 +230,7 @@ def main():
         added = community.sync_skill_contributions([c for c in cards if not c["_variant"]])
         if added:
             print("recorded on the community page: " + ", ".join(added))
-    errors += community.validate([c["name"] for c in cards]) + community.validate_cards(cards) + community.validate_templates() + workshops.validate(workshops.load()) + install.validate()
+    errors += community.validate([c["name"] for c in cards]) + community.validate_cards(cards) + community.validate_templates() + workshops.validate(workshops.load()) + install.validate() + reports.validate({c['name'] for c in cards}, community.load()[0])
     for w in warnings:
         print(f"warning: {w}")
     for e in errors:

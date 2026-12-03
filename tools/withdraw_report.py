@@ -5,7 +5,7 @@ Withdraw a usage report that was recorded automatically: undo exactly what it ch
 
 Run by the intake workflow when a maintainer adds the label "withdrawn" to a usage-report issue.
 Removes the report from the community record and, on the skill's card, the evidence sentence,
-the institution and the tool result it added, and restores the maturity level it changed.
+the institution and the tool result it added, and restores the maturity level it changed. The full report leaves the skill page.
 """
 import sys
 from pathlib import Path
@@ -20,6 +20,9 @@ REC = ROOT / "community" / "contributors.yaml"
 def main():
     issue = int(sys.argv[1])
     log = (yaml.safe_load(LOG.read_text(encoding="utf-8")) if LOG.exists() else None) or {}
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import reports
+    reports.remove(issue)  # the full report leaves the skill page in every case
     what = log.pop(issue, None)
     if not what:
         print("No automatic changes recorded for this issue.")
