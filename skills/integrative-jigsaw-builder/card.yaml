@@ -1,0 +1,37 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: integrative-jigsaw-builder
+title: Integrative Jigsaw Builder
+version: 0.1.0
+summary: Designs a complete, ready-to-run integrative jigsaw activity from any source material (textbook chapter, one or more journal papers, review, case, dataset).
+tasks:
+- Build a jigsaw activity from this chapter
+- Turn these papers into a jigsaw / peer-teaching session
+- Design an integrative group activity around one phenomenon
+- Write guiding questions and an integration task for expert groups
+- Make an assessment rubric for a jigsaw integration product
+users:
+- educators
+audience:
+- Educators
+inputs:
+- 'Required: the source material'
+outputs:
+- 'One package: material inventory and assumptions'
+runs_code: false
+maturity: draft
+tested_in:
+  claude: works
+  chatgpt: untested
+  gemini: untested
+  copilot: untested
+last_tested: null
+used_at: []
+evidence: 'Tested in Claude by the author, as reported in the submission (issue #16).'
+frameworks: []
+origin_institution: Weizmann Institute of Science (Gutwirth Medical School)
+derived_from: New skill
+maintainers:
+- Contributor (Weizmann Institute of Science (Gutwirth Medical School))
+reviewers: []
+license: CC-BY-4.0
+starter: false

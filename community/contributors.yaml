@@ -156,3 +156,8 @@ contributions:
     skill: plain-language-writer
     person: "Talia H. Swartz, MD, PhD"
     link: https://github.com/ai-skills-without-borders/skills/tree/main/skills/plain-language-writer
+  - date: 2026-12-03
+    type: skill
+    institution: weizmann
+    skill: integrative-jigsaw-builder
+    link: https://github.com/ai-skills-without-borders/skills/issues/16
