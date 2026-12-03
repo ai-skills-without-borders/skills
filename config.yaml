@@ -12,11 +12,12 @@ no_auto_publish: []
 # show the GitHub forms and the contact email instead.
 web_forms:
   endpoint: "https://script.google.com/macros/s/AKfycbztGQsFR4mGwYSxuN7Ib0dJx4gDszt1qao5qIRhwGGV9EwOOHkf1IFWwZZY68bi_EjQ/exec" # Apps Script relay (worker/relay.gs) to the Worker; some networks block workers.dev
+  files: "https://asb-forms.amit-shraga.workers.dev" # where the Worker keeps uploaded .skill/.zip files
   turnstile_sitekey: "0x4AAAAAAGFhaPZ_NDUNkctv" # the Turnstile widget's site key (public)
 repo: ai-skills-without-borders/skills        # <github-org>/<repo>
 site_url: https://ai-skills-without-borders.github.io/skills/
 plugin_name: ai-skills-without-borders
-version: 1.0.8
+version: 1.0.9
 contact: "Amit Shraga (Weizmann Institute of Science) and Talia H. Swartz (Icahn School of Medicine at Mount Sinai)"
 founders:
   - name: "Amit Shraga, PhD"
