@@ -321,6 +321,9 @@ def build(body, author=None, issue=None, date=None, overrides=None, zpath=None, 
         if d.resolve() in target.parents:
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
+    if (d / "scripts").is_dir() and any((d / "scripts").iterdir()):  # the card says so when the skill brings code
+        card_text = (d / "card.yaml").read_text(encoding="utf-8")
+        (d / "card.yaml").write_text(re.sub(r"^runs_code:.*$", "runs_code: true", card_text, count=1, flags=re.M), encoding="utf-8")
     if basis and not (d / "references" / "pedagogical-basis.md").exists():
         (d / "references" / "pedagogical-basis.md").write_text(basis, encoding="utf-8")
 
