@@ -63,8 +63,11 @@ jobs:
           url=$(grep -oE 'https://github\.com/(user-attachments/files|[^ )]+/files)/[^ )]+\.(zip|skill)' /tmp/sub/body.md | head -1 || true)
           if [ -z "$url" ]; then
             # A file uploaded through the website: only from the library's own Worker.
-            host=$(python -c "import yaml,urllib.parse;print(urllib.parse.urlparse(yaml.safe_load(open('config.yaml'))['web_forms']['endpoint']).netloc)")
-            [ -n "$host" ] && url=$(grep -oE "https://${host}/file/[0-9a-f-]{36}\.zip" /tmp/sub/body.md | head -1 || true)
+            # The form may post through a relay, so files can live on web_forms.files rather than the endpoint.
+            hosts=$(python -c "import yaml,urllib.parse;w=yaml.safe_load(open('config.yaml'))['web_forms'];print(' '.join(urllib.parse.urlparse(u).netloc for u in (w.get('files') or '', w.get('endpoint') or '') if u))")
+            for host in $hosts; do
+              if [ -z "$url" ]; then url=$(grep -oE "https://${host//./\\.}/file/[0-9a-f-]{36}\.zip" /tmp/sub/body.md | head -1 || true); fi
+            done
           fi
           if [ -n "$url" ]; then curl -sSL -H "Authorization: Bearer $GH_TOKEN" -o /tmp/sub/skill.zip "$url"; fi
 
