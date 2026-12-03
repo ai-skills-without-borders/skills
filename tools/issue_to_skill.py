@@ -296,12 +296,26 @@ def build(body, author=None, issue=None, date=None, overrides=None, zpath=None, 
 
     d = SKILLS / name
     if d.exists() and not overwrite:
-        raise SystemExit(f"A skill named '{name}' already exists. Choose another name, or suggest a change to the existing skill.")
+        # A submission under an existing skill's name is a new version of that skill. Its instructions
+        # (and, from a ZIP, its reference files) replace the old ones; the card keeps its history
+        # (maturity, used_at, evidence, maintainers) and its version moves up one minor step.
+        # Untrusted and website submissions still arrive as a pull request for a maintainer's approval.
+        card_text = (d / "card.yaml").read_text(encoding="utf-8")
+        old = (yaml.safe_load(card_text) or {}).get("version", "0.1.0")
+        parts = [int(p) if p.isdigit() else 0 for p in str(old).split(".")[:3]] + [0, 0, 0]
+        card_text = re.sub(r"^version:.*$", f"version: {parts[0]}.{parts[1] + 1}.0", card_text, count=1, flags=re.M)
+        if zpath:
+            keep = {d / "card.yaml", d / "references", d / "references" / "pedagogical-basis.md"}
+            for p in sorted(d.rglob("*"), reverse=True):  # the library's pedagogical basis stays unless the ZIP replaces it
+                if p not in keep:
+                    p.rmdir() if p.is_dir() else p.unlink()
+    else:
+        card_text = ("# Skill card — see GOVERNANCE.md for field meanings and maturity levels\n"
+                     + yaml.safe_dump(card, sort_keys=False, allow_unicode=True, width=200))
     (d / "references").mkdir(parents=True, exist_ok=True)
     front = yaml.safe_dump({"name": name, "description": description}, sort_keys=False, allow_unicode=True, width=10**6)
     (d / "SKILL.md").write_text(f"---\n{front}---\n\n{text}", encoding="utf-8")
-    (d / "card.yaml").write_text("# Skill card — see GOVERNANCE.md for field meanings and maturity levels\n"
-                                 + yaml.safe_dump(card, sort_keys=False, allow_unicode=True, width=200), encoding="utf-8")
+    (d / "card.yaml").write_text(card_text, encoding="utf-8")
     for rel, data in extra.items():
         target = (d / rel).resolve()
         if d.resolve() in target.parents:
