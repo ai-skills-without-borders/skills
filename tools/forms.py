@@ -39,7 +39,7 @@ def _usage_fields(body):
         k = body.index(_field(body, "task"))
         body.insert(k, {"type": "dropdown", "id": "context", "attributes": {
             "label": "How did you use it?",
-            "description": "Real teaching moves a skill up the maturity ladder: at the institution that wrote it, to Tested at origin; at another institution, to Tested elsewhere.",
+            "description": "When its output was used (as-is or after edits), a report moves a skill up: at the institution that wrote it, to Tested at origin; at another institution, a trial or preparation to Tried elsewhere, and real teaching to Used elsewhere, the top level.",
             "options": CONTEXT}, "validations": {"required": True}})
 
 

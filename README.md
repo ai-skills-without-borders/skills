@@ -23,7 +23,7 @@ Each skill is a folder with a `SKILL.md` file in the open [Agent Skills](https:/
 | [clinical-integration-notebooks](skills/clinical-integration-notebooks) | Builds clinical integration sessions for a methods-based course. | No | draft |
 | [committee-meeting-planner](skills/committee-meeting-planner) | Helps a graduate student plan, run and write up their own thesis committee meeting, from the scheduling poll to the summary of the committee's advice. | No | draft |
 | [curriculum-map-builder](skills/curriculum-map-builder) | Builds and maintains a curriculum map that links course goals to module goals, session objectives and assessment items, and checks that every goal is taught and tested. | No | draft |
-| [exam-question-writer](skills/exam-question-writer) | Blueprints and writes objective-aligned SBA, short-answer and data-interpretation items, checked for item-writing flaws. | No | tested at origin |
+| [exam-question-writer](skills/exam-question-writer) | Blueprints and writes objective-aligned SBA, short-answer and data-interpretation items, checked for item-writing flaws. | No | tried elsewhere |
 | [integrative-jigsaw-builder](skills/integrative-jigsaw-builder) | Designs a ready-to-run integrative jigsaw activity from any source material, building from an authentic challenge to the expert topics. | No | draft |
 | [journal-club-planner](skills/journal-club-planner) | Helps a student prepare to present a research paper at journal club. | No | draft |
 | [leadership-communication-meeting-organizer](skills/leadership-communication-meeting-organizer) | Helps faculty or student leaders organize and run a structured meeting where everyone takes a role, speaks and gives feedback to practice leadership communication. | No | draft |

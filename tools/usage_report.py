@@ -6,8 +6,11 @@ Record a usage report: update the skill's card and the community record.
 From the report it sets:
   used_at      the reporting institution, if it may be listed
   tested_in    the tool used, as "works", when the output was used
-  maturity     Draft -> Tested at origin (real teaching at the institution that wrote it);
-               Draft or Tested at origin -> Tested elsewhere (real teaching at another institution).
+  maturity     at the institution that wrote it: -> Tested at origin (any use);
+               at another institution: -> Tried elsewhere (preparing teaching or a trial),
+                                       -> Used elsewhere (real teaching with learners; the top level).
+               The output must have been used, as-is or after edits; a report saying it was not used
+               never moves the level, and a level never moves down. Reviewed is never set automatically.
                Reviewed is never set automatically.
   evidence     one more sentence, linking the report
   last_tested  the month of the report
@@ -30,7 +33,7 @@ import community
 import reports
 
 ROOT = Path(__file__).resolve().parent.parent
-LADDER = ["draft", "tested-at-origin", "tested-elsewhere", "reviewed"]
+LADDER = ["draft", "tested-at-origin", "tried-elsewhere", "reviewed", "used-elsewhere"]
 TOOL_KEYS = {"claude": "claude", "chatgpt": "chatgpt", "gemini": "gemini", "copilot": "copilot"}
 
 
@@ -116,11 +119,14 @@ def main():
         # so nothing is changed; the contributor is asked to send it through the form.
         print("needs-form", file=sys.stderr)
         sys.exit(3)
-    # Only the form's explicit answer counts as real teaching. A report written as free text may describe
-    # earlier teaching, not use of this skill's output, so it never moves the maturity level by itself.
-    real = form and "real teaching" in get("How did you use it").lower()
+    # The form's context answer is shown in the evidence line. Any context moves the level up, as long as
+    # the form says the skill's output was used (as-is or after edits).
+    context = get("How did you use it").lower()
+    real = "real teaching" in context
+    prep = "preparing" in context
     outcome = get("Outcome").lower()
-    used = "not used" not in outcome
+    used = bool(outcome) and "not used" not in outcome
+    as_is = "as-is" in outcome or "as is" in outcome
     listing = form and "[x]" in get("Listing").lower()
     tool_answer = get("AI tool").lower()
     tool = next((v for k, v in TOOL_KEYS.items() if k in tool_answer), "")
@@ -133,13 +139,15 @@ def main():
         card.setdefault("tested_in", {})[tool] = "works"
         changes.append(f"marked it as working in {tool}")
     level = card.get("maturity", "draft")
-    if real and used:
-        target = "tested-at-origin" if inst == origin_id(rec, card) else "tested-elsewhere"
-        if LADDER.index(target) > LADDER.index(level) and level != "reviewed":
+    if used:
+        target = ("tested-at-origin" if inst == origin_id(rec, card)
+                  else "used-elsewhere" if real else "tried-elsewhere")
+        if LADDER.index(target) > LADDER.index(level):
             card["maturity"] = target
             changes.append(f"moved it from {level} to {target}")
     tool_shown = next((t for t in forms.TOOLS if t.lower() == get("AI tool").strip().lower()), "")  # only known answers reach the page
-    sentence = (f"Used {'in real teaching' if real else 'in preparation or a trial'} at {inst_name}"
+    how = "in real teaching" if real else "while preparing teaching" if prep else "in a trial"
+    sentence = (f"{'Used' if used else 'Tried'} {how}{', output used as-is,' if as_is else '' if used else ', output not used,'} at {inst_name}"
                 f"{f' with {tool_shown}' if tool_shown and not tool_shown.lower().startswith('another') else ''}"
                 f", as reported in issue #{a.issue}.")
     ev = (card.get("evidence") or "").strip()

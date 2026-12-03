@@ -2,8 +2,8 @@
 (function () {
   const { esc, GH, TOOLS } = window.ASBsite;
   const CATALOG = window.ASB_CATALOG || [];
-  const LADDER = ["draft", "tested-at-origin", "tested-elsewhere", "reviewed"];
-  const LABEL = { "draft": "Draft", "tested-at-origin": "Tested at origin", "tested-elsewhere": "Tested elsewhere", "reviewed": "Reviewed" };
+  const LADDER = ["draft", "tested-at-origin", "tried-elsewhere", "reviewed", "used-elsewhere"];
+  const LABEL = { "draft": "Draft", "tested-at-origin": "Tested at origin", "tried-elsewhere": "Tried elsewhere", "reviewed": "Reviewed", "used-elsewhere": "Used elsewhere" };
   const STATE = { "untested": "not yet tested", "works": "works", "works-with-limits": "works, with limits", "broken": "broken" };
   const USERS = { "educators": "Educators", "learners": "Learners", "program-staff": "Program staff" };
   const hay = c => [c.name, c.title, c.summary, c.description, ...(c.tasks || []), ...(c.audience || []), ...(c.frameworks || [])].join(" ").toLowerCase();

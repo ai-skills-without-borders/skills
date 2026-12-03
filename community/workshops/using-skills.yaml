@@ -144,8 +144,8 @@ agenda:
     or to use the demonstration skill.
   participants:
   - Open the catalog, find a skill that matches their document, and read its page.
-  say: 'Every skill page tells you how far to trust it. Draft means only its author has tested it. Tested elsewhere
-    means educators at another institution used it for real teaching. Whatever the level, read the limitations:
+  say: 'Every skill page tells you how far to trust it. Draft means only its author has tested it. Used elsewhere
+    means educators at another institution used its output with their learners. Whatever the level, read the limitations:
     they tell you what you must always check.'
   check: Everyone has a skill page open.
 - minutes: 15
@@ -214,7 +214,7 @@ agenda:
   - 20
   facilitator:
   - Ask everyone to fill in the recording sheet (3 minutes) and collect the sheets.
-  - 'Explain the usage report: it is how a skill moves from Draft to Tested elsewhere. Participants with a GitHub
+  - 'Explain the usage report: it is how a skill moves up, to Tried elsewhere and Used elsewhere. Participants with a GitHub
     account can send it themselves; for everyone else, you will send it from their sheet, with their consent.'
   - 'Close with the next steps (slide 20) and a quick round: one sentence each on what they will try next.'
   participants:
@@ -486,7 +486,7 @@ slides:
   - '**What it does**, and when to use it'
   - '**What it needs** from you'
   - '**What it produces**'
-  - '**Maturity**: Draft, Tested at origin, Tested elsewhere, Reviewed'
+  - '**Maturity**: Draft, Tested at origin, Tried elsewhere, Reviewed, Used elsewhere'
   - '**Limitations**: what you must always check'
   notes: Open a skill page on the projector and point to each of these. Maturity tells you how far to trust it;
     the limitations tell you what to check.
@@ -592,7 +592,7 @@ slides:
   points:
   - '**Fill in the recording sheet** (3 minutes)'
   - '**It becomes a usage report**, with your consent'
-  - '**Reports move a skill up**, from Draft to Tested elsewhere'
+  - '**Reports move a skill up**, as far as Used elsewhere'
   - '**What went wrong** goes to the skill''s author'
   notes: Collect the sheets. Participants with a GitHub account can also send a usage report themselves from the
     skill's page.

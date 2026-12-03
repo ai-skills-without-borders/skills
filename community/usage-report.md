@@ -1,6 +1,6 @@
 # Usage report
 
-A usage report records one real use of a skill. It's the evidence that moves a skill from `draft` to `tested-elsewhere`, and it tells the next educator what to expect. Submit it through the **Usage report** issue form or the web form on the catalog site.
+A usage report records one use of a skill: in teaching, while preparing it, or in a trial. It's the evidence that moves a skill up, to `tried-elsewhere` or `used-elsewhere`, and it tells the next educator what to expect. Submit it through the **Usage report** issue form or the web form on the catalog site.
 
 Don't include patient data, learner names or grades, or unpublished material.
 
