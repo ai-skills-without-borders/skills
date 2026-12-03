@@ -20,7 +20,11 @@ const PER_HOUR = 5;
 
 export default {
   async fetch(req, env) {
-    const origin = req.headers.get("Origin") || "";
+    // Requests can also arrive through the Google Apps Script relay (worker/relay.gs), for networks that
+    // block workers.dev. The relay can't send the browser's Origin or address, so it names the site in
+    // X-ASB-Origin, and the per-address limit is skipped for it (Turnstile still checks every submission).
+    const relayed = req.headers.get("X-ASB-Relay") === "apps-script";
+    const origin = req.headers.get("Origin") || (relayed ? req.headers.get("X-ASB-Origin") || "" : "");
     const allowed = new URL(env.SITE).origin;
     const cors = {
       "Access-Control-Allow-Origin": origin === allowed ? origin : allowed,
@@ -47,7 +51,7 @@ export default {
     try { data = JSON.parse(raw); } catch { return reply(400, { error: "The form could not be read. Please try again." }); }
     if (data.website) return reply(200, { ok: true });   // honeypot: a field people never see
 
-    const ip = req.headers.get("CF-Connecting-IP") || "";
+    const ip = relayed ? "" : req.headers.get("CF-Connecting-IP") || "";
     const human = await verifyTurnstile(env, data.token, ip);
     if (!human) return reply(403, { error: "The check that you are a person didn't pass. Reload the page and try again." });
 
