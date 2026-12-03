@@ -1,7 +1,7 @@
 # Skill card — see GOVERNANCE.md for field meanings and maturity levels
 name: syllabus-builder
 title: Syllabus Builder
-version: 0.1.0
+version: 0.2.0
 summary: Builds or updates a syllabus from partial course material, with an evidence-based (E/P/X) map to any competency framework.
 tasks:
 - Build a syllabus
@@ -20,7 +20,7 @@ outputs:
 - Syllabus (Word or Markdown)
 - Course-leader report
 - Companion data file for updates
-runs_code: false
+runs_code: true
 maturity: tested-at-origin
 tested_in:
   claude: works

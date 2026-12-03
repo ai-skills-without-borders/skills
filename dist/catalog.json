@@ -852,7 +852,7 @@
   {
     "name": "syllabus-builder",
     "title": "Syllabus Builder",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "summary": "Builds or updates a syllabus from partial course material, with an evidence-based (E/P/X) map to any competency framework.",
     "tasks": [
       "Build a syllabus",
@@ -877,7 +877,7 @@
       "Course-leader report",
       "Companion data file for updates"
     ],
-    "runs_code": false,
+    "runs_code": true,
     "maturity": "tested-at-origin",
     "tested_in": {
       "claude": "works",
@@ -904,7 +904,7 @@
     "reviewers": [],
     "license": "CC-BY-4.0",
     "starter": false,
-    "description": "Builds or updates a course syllabus from whatever course material exists (complete or partial) and maps the course to the institution's competency framework with evidence-based rules — institutional EPAs, AAMC Foundational Competencies, the AAMC GREAT MD-PhD competencies, AI competencies, or any framework the educator supplies. For course leaders in medical, MD-PhD, PhD and biomedical-research programs, any course kind (block, module, longitudinal track, lab course, elective) and any teaching format (lecture, PBL, RBL, TBL, CBL, simulation, labs, journal club). Use whenever someone wants to create, draft, fill in, update or review a syllabus or course outline; map a course or assignment to competencies, EPAs or milestones; check which competencies a course covers or where its gaps are; or says \"here are my course materials, make the syllabus\" — even with only an outline, a few slide decks or a verbal description.",
+    "description": "Builds or updates a course syllabus from whatever course material exists (complete or partial) and maps the course, with evidence-based rules, to the EPA and competency framework the course leader supplies. Works in the institution's own Word template, letterhead and language. For course leaders in medical, MD-PhD, PhD and biomedical-research programs, any course kind (block, module, longitudinal track, lab course, elective) and any format (lecture, PBL, RBL, TBL, CBL, simulation, labs, journal club). Use whenever someone wants to create, draft, fill in, update or review a syllabus or course outline; map a course, session or assignment to EPAs, competencies or milestones; check which competencies a course covers or where its gaps are; or says \"here are my course materials, make the syllabus\" — even with only an outline, a few slide decks or a verbal description.",
     "zip": "downloads/syllabus-builder.zip",
     "zip_flat": "downloads/syllabus-builder-gemini-copilot.zip",
     "paste": "paste/syllabus-builder.md",
