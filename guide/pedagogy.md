@@ -64,6 +64,7 @@ Objectives, activities and assessment are designed together, so learners practis
 - `lesson-format-checker`: Every lesson segment names the objective it serves, and every objective is served.
 - `curriculum-map-builder`: Links course goals, module goals, session objectives and assessment items, and flags goals that are never taught or never assessed.
 - `clinical-integration-notebooks`: Each case is chosen to fit only methods already taught by that date, and the evaluation criteria follow the session's goals.
+- `integrative-jigsaw-builder`: The integration product, guiding questions and IKI rubric are designed together around one challenge.
 
 #### 3. Observable, levelled objectives — *Standard*
 
@@ -102,6 +103,7 @@ Learners do something with the material in class, rather than only listen. It ra
 - `reading-material-generator`: Readings end with questions students answer, not only text to absorb.
 - `journal-club-planner`: The audience takes rotating roles, and at least a third of the session goes to discussion the student leads.
 - `clinical-integration-notebooks`: Teams choose methods and combine them into one investigation plan, then defend it in a chalk talk and Q&A.
+- `integrative-jigsaw-builder`: Students learn a topic as experts, teach it to peers and build the integration product themselves.
 
 **Limit:** In medical education, much of the evidence comes from studies with weak designs, and flipped classrooms in particular show mixed effects on knowledge. The randomized trial by Boedeker et al. (2025) is the strongest single result.
 
@@ -139,6 +141,7 @@ Working memory is limited, and novices need guidance: one inference per prompt, 
 - `lesson-format-checker`: Time estimates on every part; provided code at first exposure, student-written code once the pattern is known.
 - `learning-objectives-designer`: One target per objective.
 - `plain-language-writer`: Puts the one point the reader needs first, keeps terms the readers know, and removes wording that makes text harder to follow on a first read.
+- `integrative-jigsaw-builder`: One uniform expert script, balanced reading load, a shared glossary for chained topics and a 2-minute topic map.
 
 #### 7. Retrieval practice with feedback — *Research*
 
@@ -181,6 +184,7 @@ Specific, timely feedback about the task, with a clear next step, is among the s
 
 - `leadership-communication-meeting-organizer`: Every speaker gets one specific strength and one specific next step, about the talk and not the person, in a safe setting.
 - `journal-club-planner`: The student explains each figure first, and the feedback checks and sharpens that reading.
+- `integrative-jigsaw-builder`: Facilitator prompts while groups work, a closing comparison of products, and rubric descriptors written for the challenge.
 
 **Limit:** The large review is mostly from schools; the medical-education source is a practical guide, not a trial.
 
@@ -240,6 +244,7 @@ Working on problems activates prior knowledge and stores it where it will be use
 
 - `pbl-rbl-session-builder`: Case- or tool-driven phases, learning issues and research questions, calibrated to the student stage.
 - `clinical-integration-notebooks`: Every task starts from a recent real patient case (NEJM), and students reason from the case to the mechanism, not to the diagnosis.
+- `integrative-jigsaw-builder`: An authentic challenge (a clinical phenomenon, unexplained finding or experimental decision) drives which topics are learned.
 
 **Limit:** Whole PBL curricula show modest or mixed knowledge effects (Colliver, 2000), so the skill adds the structure of the layer-1 principles.
 
@@ -318,6 +323,7 @@ Disclose AI use, protect privacy, give equal access, keep the educator in charge
 - Every skill: An AI-assistance line in the institution's wording; no identifiable patient or learner data; the educator approves before anything is final; no invented sources.
 - The library: Open format and paste-in versions, so access does not depend on one paid tool.
 - `plain-language-writer`: Stops for the educator's approval of the main changes, never makes a claim stronger or weaker, and asks instead of guessing what a sentence means.
+- `integrative-jigsaw-builder`: An explicit AI-use policy for every activity; proposed sources are marked to verify and citations are never invented.
 
 *See also:* [AAMC: Advancing AI Across Academic Medicine resource collection](https://www.aamc.org/about-us/mission-areas/medical-education/advancing-ai-across-academic-medicine-resource-collection)
 
@@ -336,6 +342,7 @@ Unrestricted AI help can raise practice scores and lower real learning. Student-
 **Where it appears**
 
 - `journal-club-planner`: The student explains each figure in their own words first; the AI checks and fills gaps instead of explaining the paper for them.
+- `integrative-jigsaw-builder`: The expert sheet must be the pair's own work; AI may clarify concepts but not produce it.
 
 **Limit:** The trial was in high-school mathematics, and no health-professions study yet tests whether AI guardrails protect learning. Journal Club Planner is the first skill built this way; other learner-facing skills should follow it.
 <!-- PRINCIPLES:END -->

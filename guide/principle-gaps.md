@@ -30,7 +30,6 @@ Candidates for a new skill, or an addition to an existing one.
 
 These skills rest mainly on standards and policies (such as funder rules) rather than on teaching principles. Check whether a teaching principle applies, and add it to `guide/principles.yaml`.
 
-- `integrative-jigsaw-builder`
 - `mstp-t32-planner`
 
 ## Principles per skill
@@ -41,7 +40,7 @@ These skills rest mainly on standards and policies (such as funder rules) rather
 | `committee-meeting-planner` | 3 |
 | `curriculum-map-builder` | 3 |
 | `exam-question-writer` | 5 |
-| `integrative-jigsaw-builder` | 1 |
+| `integrative-jigsaw-builder` | 7 |
 | `journal-club-planner` | 4 |
 | `leadership-communication-meeting-organizer` | 3 |
 | `learning-objectives-designer` | 5 |
