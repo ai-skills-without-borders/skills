@@ -1,7 +1,7 @@
 # Skill card — see GOVERNANCE.md for field meanings and maturity levels
 name: plain-language-writer
 title: Plain Language Writer
-version: 0.1.0
+version: 0.2.0
 summary: Writes or edits teaching text so it is clear and sounds human, with before-and-after changes for your approval.
 tasks:
 - Make text plainer
