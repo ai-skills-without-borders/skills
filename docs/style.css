@@ -272,6 +272,7 @@ a.node { text-decoration: none; display: block; }
 @media (max-width: 820px) {
   .prose table { display: block; overflow-x: auto; }
   .seg { display: flex; }
+  .seg button { flex: 1 1 auto; }
 }
 
 /* ---------- visuals ---------- */

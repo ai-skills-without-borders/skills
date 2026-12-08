@@ -50,6 +50,8 @@
     const list = document.getElementById("list");
     const note = document.getElementById("closest");
     if (note) note.hidden = !(words.length && items.length && best < words.length);
+    const count = document.getElementById("count");
+    if (count) count.textContent = items.length === CATALOG.length ? "" : `${items.length} skill${items.length === 1 ? "" : "s"} shown`;
     if (!items.length) {
       list.innerHTML = `<p class="empty">No skill matches${q ? ` “${esc(q)}”` : ""}${u ? ` for ${esc(USERS[u].toLowerCase())}` : ""}. Try other words, browse <a href="skills.html" onclick="document.getElementById('q').value='';">all skills</a>, or <a href="${GH}/issues/new?template=new-skill.yml">propose a skill for this task</a>.</p>`;
       return;
@@ -72,7 +74,8 @@
           <div><h4>You get</h4><ul>${li(c.outputs)}</ul></div>
           <div class="wide"><h4>Tested in</h4><div class="tested">${tested}</div></div>
           <div class="wide actions">
-            <a class="btn primary" href="${esc(c.zip)}" download>Download ZIP</a>
+            <a class="btn primary" href="${esc(c.zip)}" download>ZIP for Claude and ChatGPT</a>
+            <a class="btn primary" href="${esc(c.zip_flat)}" download>ZIP for Gemini and Copilot</a>
             <a class="btn plain" href="${esc(c.paste)}">Paste-in version</a>
             <a class="btn plain" href="skills/${esc(c.name)}.html">Full skill page</a>
           </div>
