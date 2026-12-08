@@ -1,6 +1,6 @@
 # Plain Language Writer — paste-in version
 
-From the AI Skills Without Borders library, v0.1.0 (CC-BY-4.0). Source: https://github.com/ai-skills-without-borders/skills/tree/main/skills/plain-language-writer
+From the AI Skills Without Borders library, v0.2.0 (CC-BY-4.0). Source: https://github.com/ai-skills-without-borders/skills/tree/main/skills/plain-language-writer
 
 How to use: paste the **Instructions** section into the instructions of a custom GPT, Gem or Project (or at the start of a chat). Add the **Reference files** as knowledge files, or paste them too if there is room. Where the instructions mention a file such as `references/x.md`, it is included below under that name.
 
@@ -207,6 +207,41 @@ A final line that sums up or moralizes.
 
 - Example: "In the end, good teaching is good teaching." "This isn't a syllabus. It's a promise to your students."
 - Instead: stop when the information is done.
+
+## Labeled lines
+
+Labels in front of a sentence, as if the text were a form.
+
+- Example: "Next move: pilot the method cards in one module." "Bottom line:" "Key takeaway:"
+- Instead: say it in an ordinary sentence. "I'd start by trying the method cards in one module next fall."
+
+## Clipped notes that start with a name
+
+A name followed by a fragment, like a note to yourself.
+
+- Example: "Marro. Students design the edit that would test the patient's variant."
+- Instead: write a full sentence with the person's full name. "Samuele Marro leads the session, where students plan how they would test the patient's variant."
+
+## Coined shorthand
+
+Labels the writer made up while working, which readers have never seen.
+
+- Example: "the anchor patient," "the anchor case."
+- Instead: use the plain words. "The patient case."
+
+## Abstract phrases
+
+Phrases that sound like a heading instead of something a person would say.
+
+- Example: "choosing under real limits," "the objectives were just settled."
+- Instead: say what actually happens. "Picking a method when money, time or samples are limited." "The lectures and their objectives stay the same."
+
+## Describing the machinery
+
+Talking about the tools or steps behind a result instead of the result.
+
+- Example: "The commit there matches mine, and pull request #11 is open."
+- Instead: say what it means for the reader. "Your new skill is on GitHub, waiting for you or Amit to approve it." Leave out tool names, file paths and technical steps unless the reader asked about them.
 
 ### File: `references/pedagogical-basis.md`
 
