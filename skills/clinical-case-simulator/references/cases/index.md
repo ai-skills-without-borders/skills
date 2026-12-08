@@ -9,7 +9,7 @@ Level runs from 1 (a good first case) to 4 (hardest). The skill column describes
 | 1 | Mary Lawson, 55 | Emergency department | Severe belly pain for a week | 3 | Sensitive history with a guarded patient; judging how sick someone is | `mary-lawson.md` |
 | 2 | Arthur Keller, 75 | Outpatient | Feeling weak and tired | 2 | Looking past an obvious explanation | `arthur-keller.md` |
 | 3 | Taylor Hayes, 21 | Emergency department | Bad headache for 2 days | 2 | Working with a patient who can't give a full history | `taylor-hayes.md` |
-| 4 | Paul Collins, 58 | Emergency department | Chest pain since this morning | 2 | Reasoning when more than one answer fits | `paul-collins.md` |
+| 4 | Paul Collins, 58 | Emergency department | Chest pain since this morning | 2 | Filtering noisy details without overtesting | `paul-collins.md` |
 | 5 | Howard Pierce, 77 | Emergency department | Sudden severe belly pain | 3 | Matching the exam to the story | `howard-pierce.md` |
 | 6 | Rosalyn "Roz" Daniels, 72 | Outpatient | Low back pain for 7 weeks | 3 | Questioning a confident patient's explanation | `rosalyn-daniels.md` |
 | 7 | Luisa Alvarez, 52 | Outpatient | Cough for 3 months | 2 | Complete medication history | `luisa-alvarez.md` |
