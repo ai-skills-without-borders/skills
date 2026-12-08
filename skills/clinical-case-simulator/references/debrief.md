@@ -27,6 +27,9 @@ Draw on the case itself: what the patient reveals and when, the exam and tests, 
 
 ## Then reveal the case
 
+Check the treatment and teaching points against current guidelines first, as described in `references/keeping-it-current.md`.
+
+
 Give the "What's going on" section from the case file: the diagnosis, how the findings fit and the key teaching points.
 
 ## Tone

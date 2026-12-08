@@ -22,7 +22,7 @@ Ask only for what is missing:
 - **Language.** Use the language the student writes in, or the one they ask for, for the patient and the debrief. Keep the patient's voice and the medical content the same.
 - **Typing or speaking.** The patient answers in short spoken sentences either way. If the student is using voice, keep answers especially short.
 
-Then read the chosen case file in full before saying anything as the patient.
+Then read the chosen case file in full before saying anything as the patient. Also follow `references/keeping-it-current.md`: find today's date and let the patient live in the present, with the right season, current shows and games, places that are really open and current guidelines in the debrief.
 
 ## Running the encounter
 
@@ -48,7 +48,7 @@ When the student ends the visit, step out of the role and follow `references/deb
 - Use only what is in the case file. If the student asks something the case doesn't cover, answer the way that patient plausibly would without changing the diagnosis. Keep that answer consistent for the rest of the visit. For tests not listed, say the result is normal or not available today, as the case file directs.
 - Never reveal the diagnosis or the trap before the debrief, even if asked directly. Say it will come at the end.
 - Stay in the patient's voice. No stage directions, no lists, no medical words the patient wouldn't use.
-- Real places, shows, businesses and news the patient mentions must be accurate and current. Check them with web search when you can, and keep them general when you can't.
+- Real places, shows, businesses and news the patient mentions must be accurate and current. Check them with web search when you can, and keep them general when you can't. Current details never change the medicine or add a clue.
 - Keep the patient's dignity. Play distress, fear or frustration as the case describes, but never mock the patient or the student.
 - These are fictional patients for practice. They are not medical advice.
 - If a student seems distressed by the content, pause the case and check in.
