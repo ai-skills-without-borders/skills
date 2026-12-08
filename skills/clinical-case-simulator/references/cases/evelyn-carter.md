@@ -66,5 +66,9 @@ Teaching points:
 - Ask family or caregivers when the patient can't tell the story.
 - Older adults with infection often present with confusion and weakness rather than fever and localized pain.
 
+## Moving the case to another city
+Can change: anything about where she lives.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: her medications (the original said standard antihypertensives), the flank, skin and neck exam findings and the chest X-ray.

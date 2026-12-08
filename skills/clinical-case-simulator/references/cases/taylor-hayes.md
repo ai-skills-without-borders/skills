@@ -70,6 +70,10 @@ Teaching points:
 - When the patient can't give the history, the exam and collateral history carry the case.
 - Act under uncertainty. A delay in antibiotics costs more than an imperfect workup.
 
+## Moving the case to another city
+Can change: the university, her major and the town.
+Must stay: she lives in crowded shared student housing; she started the headache in class; her roommate brought her in.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the CBC, basic metabolic panel and lactate values. The original case gave only the CSF results and CT.
 

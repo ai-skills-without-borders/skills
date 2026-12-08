@@ -70,6 +70,10 @@ Teaching points:
 - Ask patients, even physicians, what they are afraid of.
 - The history can be more telling than an early exam.
 
+## Moving the case to another city
+Can change: her neighborhood, the park where she walks and her community groups.
+Must stay: she is a retired obstetrician-gynecologist; she lives with her husband; she has had to stop her daily walks.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the CBC, calcium 10.6, alkaline phosphatase 240, the post-void residual and the rectal exam. The original gave only the MRI.
 

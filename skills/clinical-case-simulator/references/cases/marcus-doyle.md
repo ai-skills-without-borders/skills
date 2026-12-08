@@ -75,6 +75,10 @@ Teaching points:
 - Patients don't need to trust medicine. They need to trust you.
 - When a patient wants to leave, the goal is to keep the relationship intact long enough to influence the decision.
 
+## Moving the case to another city
+Can change: his neighborhood and the kind of gig work he does, and which injected opioids are common locally (check this), with the urine toxicology matched to them.
+Must stay: he injects opioids, works irregular gig jobs, has little support and distrusts the medical system.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs (the original said tachycardia and respiratory distress), the CBC, metabolic panel, lactate, toxicology and chest X-ray, the murmur description, the location of the track marks, the spleen finding and the echocardiogram details.
 

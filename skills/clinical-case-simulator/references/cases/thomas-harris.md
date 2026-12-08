@@ -67,5 +67,9 @@ Teaching points:
 - Thirst, frequent urination and weight loss together are the classic diabetes pattern.
 - Systematic review of systems finds what patients don't think to mention.
 
+## Moving the case to another city
+Can change: his suburb, his work routine and the places he eats.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the glucose, A1c, metabolic panel, beta-hydroxybutyrate, urinalysis grades and normal CBC and TSH. The original said "elevated glucose, glycosuria, ketones present."

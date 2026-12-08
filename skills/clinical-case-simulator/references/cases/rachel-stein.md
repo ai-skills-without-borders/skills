@@ -70,6 +70,10 @@ Teaching points:
 - Get the specific name of every medication, especially for someone with a psychiatric history.
 - Lithium toxicity often follows dehydration, vomiting or diarrhea, or kidney injury.
 
+## Moving the case to another city
+Can change: her neighborhood, her grocery store, her café and the show she's watching, which must be one actually available where she lives (check this).
+Must stay: she lives alone and works from home; she has been eating and drinking little; she has taken lithium for years without recent level checks.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the lithium dose, all vital signs, the lithium level of 2.6 (the original said elevated), the chemistry, TSH, CBC and ECG, and the detailed neurologic findings.
 

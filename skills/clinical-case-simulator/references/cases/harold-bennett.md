@@ -63,5 +63,9 @@ Teaching points:
 - A bladder scan is a quick bedside test that can make the diagnosis.
 - Ask about over-the-counter medicines. Antihistamines and decongestants can cause retention.
 
+## Moving the case to another city
+Can change: anything about where he lives.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs (the original said stable), the medication name, the type of cold medicine, the bladder scan volume, the creatinine, BUN and electrolytes, the urinalysis, the rectal exam and the ultrasound.

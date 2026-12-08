@@ -83,6 +83,10 @@ Teaching points:
 - A polished, calm patient can be very sick. Read the vital signs.
 - Recognize severity early, not just the diagnosis.
 
+## Moving the case to another city
+Can change: her neighborhood, the city where she works, her daughter's neighborhood and employer, and the restaurants and coffee places she mentions.
+Must stay: a senior, client-facing job where drinking at work dinners is normal; living alone; a daughter who isn't involved in her care.
+
 ## Added values
 Added to complete the case and to be checked by an educator: magnesium 1.3, AST 88, ALT 64, alkaline phosphatase 210, bilirubin 3.1 (direct 2.2) and CRP 210. The original case listed these as low, mildly elevated or markedly elevated without numbers.
 

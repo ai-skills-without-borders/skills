@@ -78,5 +78,9 @@ Teaching points:
 - An older adult with fatigue and weight loss needs a search for a physical cause even when there's an obvious emotional one.
 - Ask about stool color directly. Patients often answer "no changes" to a vague question.
 
+## Moving the case to another city
+Can change: his home town, his daughter's neighborhood and his voice, which should fit where he's from.
+Must stay: he is visiting his daughter from another city, which is why she notices how much he has changed; his last colonoscopy was more than 15 years ago.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the hemoglobin, MCV, RDW, platelet and iron values, the reticulocyte result, the normal BMP and the ECG and chest X-ray results. The original case gave only "low hemoglobin, microcytic" and a positive stool test.

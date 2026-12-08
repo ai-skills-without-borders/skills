@@ -70,6 +70,10 @@ Teaching points:
 - Pleuritic pain, shortness of breath and recent immobility together suggest pulmonary embolism.
 - A small, flat troponin can come from right heart strain.
 
+## Moving the case to another city
+Can change: her hospital, her neighborhood and where she flew.
+Must stay: she is a senior interventional cardiologist; about a week before symptoms began she took a 5 to 6 hour flight and sat working the whole time.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all the vital signs except the heart rate (the original said mild tachycardia and subtle tachypnea), the medication (amlodipine) and the calf finding.
 

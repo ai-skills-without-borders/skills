@@ -32,5 +32,8 @@ The reasoning error this case is built to invite. Say what it looks like when a 
 ## What's going on
 The diagnosis, how the findings fit together and two or three teaching points. Revealed only at the end.
 
+## Moving the case to another city
+What a school elsewhere can change (neighborhoods, stores, employers) and what must stay because it is part of the medicine (a recent flight, travel to a place with a particular infection, a job exposure). Write "nothing in this case depends on the city" if that's true.
+
 ## Added values
 Any details that were not in the original case and were added to complete it. List them so an educator can check them.

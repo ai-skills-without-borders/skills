@@ -18,6 +18,7 @@ audience:
 inputs:
 - Which case to run, or an educator's own case in the same format
 - Whether the student is typing or speaking
+- The city to set the case in, if not New York
 outputs:
 - A simulated patient visit
 - Exam findings and test results on request

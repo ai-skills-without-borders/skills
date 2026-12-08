@@ -67,6 +67,10 @@ Teaching points:
 - Labs need context. A high total protein with normal albumin suggests a paraprotein.
 - Anemia, high calcium, kidney injury and bone pain together suggest myeloma.
 
+## Moving the case to another city
+Can change: his town and his school.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs (the original said normal), the weight loss amount, the MCV, WBC, platelets, smear, BUN, sodium, potassium, total protein 9.2 and albumin 3.4 (the original said total protein elevated), ESR and urinalysis.
 

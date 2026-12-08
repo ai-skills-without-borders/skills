@@ -58,5 +58,9 @@ Teaching points:
 - ACE inhibitor cough can start weeks to months after the drug is started.
 - Exposures matter, but a normal exam and X-ray with a clear timeline point elsewhere first.
 
+## Moving the case to another city
+Can change: where she lives and works, and the country her family is from.
+Must stay: she supervises construction sites with dust exposure; she visits family in a rural area of a country with more TB than where she lives, about 6 months ago; lisinopril started about 4 months ago.
+
 ## Added values
 None. All values come from the original case.

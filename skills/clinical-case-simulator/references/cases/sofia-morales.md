@@ -67,6 +67,10 @@ Teaching points:
 - Ask about new medications, including weight-loss injections, which reduce intake.
 - Red flags for cardiac syncope: no warning, fainting with exertion or lying down, family history of sudden death, an abnormal ECG.
 
+## Moving the case to another city
+Can change: her neighborhood, the school, her roommate's job and the brand name of her weight-loss injection, which should be the local brand of tirzepatide (Mounjaro in many countries; check this).
+Must stay: she is a teacher who stands much of the day; she fainted standing in a lunch line without having eaten; she started tirzepatide a few weeks ago.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs, the orthostatic measurements, the glucose, the lab values, the pregnancy test, the ECG details and the family history. The original said "normal exam" and "normal labs."
 

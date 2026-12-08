@@ -73,6 +73,10 @@ Teaching points:
 - Hostility often comes from shame or fear. Explaining why you ask builds trust.
 - A septic joint needs arthrocentesis.
 
+## Moving the case to another city
+Can change: his neighborhood and where the skate shop is.
+Must stay: he works at a skate shop, lives with one roommate and has multiple casual partners.
+
 ## Added values
 Added to complete the case and to be checked by an educator: heart rate 102, BP 124/76 and respiratory rate 16 (the original said "otherwise stable"), the throat finding and the knee X-ray. The lab values are the first set from the original hospital note.
 

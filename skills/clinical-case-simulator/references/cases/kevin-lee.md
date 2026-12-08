@@ -63,6 +63,10 @@ Teaching points:
 - Risk stratify upper GI bleeding with the amount of blood, vital signs and hemoglobin.
 - Bright red streaks after vomiting in someone without liver disease aren't varices.
 
+## Moving the case to another city
+Can change: his neighborhood and where he went out.
+Must stay: he lives with two roommates and binged on a night out with friends.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs (the original said stable), hemoglobin 13.8 and the other lab values (the original said normal or slightly low), the rectal exam and the endoscopy finding.
 

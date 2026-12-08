@@ -68,5 +68,9 @@ Teaching points:
 - A CT without contrast rules out bleeding before treatment.
 - Aphasia isn't confusion. The patient may understand everything.
 
+## Moving the case to another city
+Can change: his town and his former employer.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs (the original said stable), the medication names, the glucose, the normal labs and ECG, the facial finding and the strength grade.

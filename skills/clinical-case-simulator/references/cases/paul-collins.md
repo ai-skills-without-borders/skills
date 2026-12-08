@@ -73,6 +73,10 @@ Teaching points:
 - Filter the noise. Order the tests the findings call for and explain why.
 - Fever, a large effusion or signs of tamponade mean higher risk.
 
+## Moving the case to another city
+Can change: his home town, his employer's city, the airports and his son's college.
+Must stay: he travels for work most weeks and flew home about 4 hours, sitting the whole way, 3 days ago; he had a viral illness a week before.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the friction rub, the ECG details, the troponin values, the CRP and ESR, the WBC of 12.1, the D-dimer, the normal chest X-ray, the echocardiogram and the normal basic metabolic panel.
 

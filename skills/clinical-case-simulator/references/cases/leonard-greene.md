@@ -73,5 +73,9 @@ Teaching points:
 - Hyperkalemia with ECG changes is an emergency. Treat before finishing the workup.
 - Stop medications that hurt the kidneys and adjust doses for kidney function.
 
+## Moving the case to another city
+Can change: his town, his children's towns, his former employer's city, his newspaper and the stores he uses.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: glipizide as his diabetes medicine, oxygen saturation, BUN 68, potassium 6.2 (the original gave 6.1 to 6.4), sodium, chloride, bicarbonate 15, glucose, pH 7.26, the ECG, the bladder scan, the measured urine output and the renal ultrasound.

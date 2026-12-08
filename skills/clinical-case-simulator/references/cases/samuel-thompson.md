@@ -59,6 +59,10 @@ Teaching points:
 - Most patients with Lyme never saw the tick.
 - Sometimes the patient already knows the answer. Listen, verify and don't over-test.
 
+## Moving the case to another city
+Can change: his neighborhood, his employer, his girlfriend's workplace and the trail.
+Must stay: he hiked about 10 days ago somewhere Lyme disease is common, with bare lower legs. If Lyme isn't common where the students are, make him someone who just got back from hiking in an area where it is, such as the northeastern United States.
+
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs, the size and side of the rash, the groin node and the normal joint, neurologic and heart findings.
 

@@ -72,6 +72,10 @@ Teaching points:
 - Atrial fibrillation without reliable anticoagulation is a source of emboli.
 - Act despite incomplete certainty. Don't wait for the abdomen to become rigid.
 
+## Moving the case to another city
+Can change: anything about where he lives.
+Must stay: nothing in this case depends on the city.
+
 ## Added values
 Added to complete the case and to be checked by an educator: the CBC numbers, bicarbonate 16, INR 1.3 and the ECG reading. The original said WBC elevated, hemoglobin low-normal and electrolytes largely normal.
 
