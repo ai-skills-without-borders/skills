@@ -41,6 +41,7 @@ body:
     label: Skill
     options:
     - Clinical Integration Task Generator (clinical-integration-notebooks)
+    - Clinical Note Coach (clinical-note-coach)
     - Committee Meeting Planner (committee-meeting-planner)
     - Curriculum Map Builder (curriculum-map-builder)
     - Exam Question Writer (exam-question-writer)

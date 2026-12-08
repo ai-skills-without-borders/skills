@@ -185,3 +185,9 @@ contributions:
     skill: exam-question-writer
     person: "Talia Swartz"
     link: https://github.com/ai-skills-without-borders/skills/issues/23
+  - date: 2026-12-08
+    type: skill
+    institution: mssm
+    skill: clinical-note-coach
+    person: "Talia H. Swartz, MD, PhD"
+    link: https://github.com/ai-skills-without-borders/skills/issues/24
