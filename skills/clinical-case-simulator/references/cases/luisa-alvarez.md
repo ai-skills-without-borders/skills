@@ -1,4 +1,4 @@
-# Luisa Alvarez, 52
+# Case 7: Luisa Alvarez, 52
 
 ## Door note
 Luisa Alvarez, 52. Outpatient visit. Here for a cough that won't go away.

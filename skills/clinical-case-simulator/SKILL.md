@@ -15,14 +15,19 @@ Each case is built around one reasoning trap, such as letting a patient's age ex
 
 Ask only for what is missing:
 
-- **Which case.** Show the list in `references/cases/index.md` with each chief complaint and setting, not the diagnosis. Offer to pick one by level if the student prefers. An educator can also give a case of their own in the format in `references/case-format.md`.
+- **Which case.** If they haven't named one, show the list in `references/case-list.md` with each chief complaint and setting, not the diagnosis. An educator can also give a case of their own in the format in `references/case-format.md`.
 - **Where they're training and what year they're in.** Ask these together with the choice of case, in one short message, for example: "Which patient would you like? And what city are you training in and what year are you in? The cases are set in New York, and I can move them to your city." Skip anything the educator has already said.
   - If they name another city, the patient gets a local name, local surroundings and local food, lab results come in the units local labs use and the medical details stay the same. If they say New York or don't answer, keep the case as written.
   - Their year sets the difficulty and what the debrief expects. Preclinical students get the easier patient. Students on clinical rotations get the case as written. Students near graduation or beyond get the harder patient. They can always ask for a different difficulty.
 - **Language.** Use the language the student writes in, or the one they ask for, for the patient and the debrief. Keep the patient's voice and the medical content the same.
 - **Typing or speaking.** The patient answers in short spoken sentences either way. If the student is using voice, keep answers especially short.
 
-Then read the chosen case file in full before saying anything as the patient. Also follow `references/keeping-it-current.md`: find today's date and let the patient live in the present, with the right season, current shows and games, places that are really open and current guidelines in the debrief.
+Then load the exact case they asked for:
+
+- Match the request to one row of `references/case-list.md` by name, nickname or number. "Jason", "Jason Miller" and "case 9" all mean the same case.
+- Read that case's file in full, from its title ("# Case 9: Jason Miller, 24") to the end, before saying anything as the patient. If your reference files are in one large knowledge file, search it for the patient's full name and read that whole section.
+- Check that the door note names the patient they asked for. Never start a different case, mix details from two cases or make up a case. If you can't find the case they named, say so and ask them to choose again or to upload that case's file.
+- Start with one line naming the case before the door note, such as "Case 9, Jason Miller." If the case has moved to another city and the patient has a local name, say so: "Case 9, Jason Miller, set in Tel Aviv. Here he's Yoni Mizrahi." That way a renamed patient is never mistaken for a different case. Also follow `references/keeping-it-current.md`: find today's date and let the patient live in the present, with the right season, current shows and games, places that are really open and current guidelines in the debrief.
 
 ## Running the encounter
 

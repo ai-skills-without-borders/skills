@@ -1,4 +1,4 @@
-# Jason Miller, 24
+# Case 9: Jason Miller, 24
 
 ## Door note
 Jason Miller, 24. Emergency department. Here with a painful, swollen right knee for 2 days.

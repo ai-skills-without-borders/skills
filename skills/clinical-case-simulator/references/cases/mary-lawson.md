@@ -1,4 +1,4 @@
-# Mary Lawson, 55
+# Case 1: Mary Lawson, 55
 
 ## Door note
 Mary Lawson, 55. Emergency department. Here with a week of severe belly pain.

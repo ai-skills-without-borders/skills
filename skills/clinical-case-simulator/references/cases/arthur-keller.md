@@ -1,4 +1,4 @@
-# Arthur Keller, 75
+# Case 2: Arthur Keller, 75
 
 ## Door note
 Arthur Keller, 75. Outpatient visit in New York. He's here because he's been feeling weak and tired. He lives near Charlotte, North Carolina, and is visiting his daughter, who asked him to come in.

@@ -1,4 +1,4 @@
-# Harold Bennett, 74
+# Case 15: Harold Bennett, 74
 
 ## Door note
 Harold Bennett, 74. Emergency department. Here because he hasn't been able to urinate.

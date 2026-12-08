@@ -1,4 +1,4 @@
-# Paul Collins, 58
+# Case 4: Paul Collins, 58
 
 ## Door note
 Paul Collins, 58. Emergency department. Woke up this morning with chest pain.

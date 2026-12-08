@@ -1,4 +1,4 @@
-# David Wu, 68
+# Case 14: David Wu, 68
 
 ## Door note
 David Wu, 68. Emergency department. Brought in by his wife for sudden trouble speaking.

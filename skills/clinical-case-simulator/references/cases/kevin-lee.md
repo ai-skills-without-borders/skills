@@ -1,4 +1,4 @@
-# Kevin Lee, 29
+# Case 12: Kevin Lee, 29
 
 ## Door note
 Kevin Lee, 29. Emergency department. Vomited this morning and saw blood in it.

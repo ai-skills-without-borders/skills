@@ -1,4 +1,4 @@
-# Rosalyn "Roz" Daniels, 72
+# Case 6: Rosalyn "Roz" Daniels, 72
 
 ## Door note
 Rosalyn Daniels, 72. Outpatient visit. Here for low back pain of several weeks. Goes by Roz.

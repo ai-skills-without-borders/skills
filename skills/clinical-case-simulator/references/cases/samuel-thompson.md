@@ -1,4 +1,4 @@
-# Samuel "Sam" Thompson, 33
+# Case 19: Samuel "Sam" Thompson, 33
 
 ## Door note
 Samuel Thompson, 33. Outpatient visit. Here about a rash. Goes by Sam.
