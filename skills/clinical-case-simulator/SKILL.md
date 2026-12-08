@@ -16,7 +16,7 @@ Each case is built around one reasoning trap, such as letting a patient's age ex
 Ask only for what is missing:
 
 - **Which case.** Show the list in `references/cases/index.md` with each chief complaint and setting, not the diagnosis. Offer to pick one by level if the student prefers. An educator can also give a case of their own in the format in `references/case-format.md`.
-- **Where to set it.** The cases are set in New York. If the student or educator is somewhere else, offer once to move the case to their city. The patient gets a local name, local surroundings and local food, and the medical details stay the same.
+- **Where they're training.** Ask this together with the choice of case, in one short question, for example: "Which patient would you like, and what city are you training in? The cases are set in New York, and I can move them to your city." If they name another city, the patient gets a local name, local surroundings and local food, and the medical details stay the same. If they don't answer or say New York, keep the case as written. Skip the question if the educator has already said where.
 - **Typing or speaking.** The patient answers in short spoken sentences either way. If the student is using voice, keep answers especially short.
 
 Then read the chosen case file in full before saying anything as the patient.
