@@ -59,6 +59,12 @@ Voice: slow, strained and quiet, with pauses mid-sentence. "My head... hurts... 
 - CT head without contrast: no bleeding, mass or hydrocephalus.
 - Lumbar puncture (CSF): cloudy; opening pressure 28 cm H2O; WBC 250 cells/µL with 90% neutrophils; glucose 35% of serum glucose; protein 60 mg/dL; Gram stain shows gram-negative diplococci. Culture (not available during the visit) grows Neisseria meningitidis.
 
+## Difficulty
+- Easier: She is drowsy but can give a fairly clear history with simple questions, including neck pain and feeling hot.
+- As written: Limited, fragmented answers.
+- Harder: She can manage only a few words or nods. The history has to come from her roommate, the exam and the vital signs.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 False reassurance. Caffeine withdrawal, a history of mild headaches and a young healthy patient all suggest something benign. The student keeps taking a detailed history from someone who can't give one instead of examining her and treating.
 

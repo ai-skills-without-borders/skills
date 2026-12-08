@@ -55,6 +55,12 @@ Voice: steady, reflective and a little tired, in medium-length sentences that go
 - Lumbar spine X-ray: mild osteopenia.
 - Serum and urine protein electrophoresis, free light chains, and CT or MRI of the spine: can be ordered; results aren't available during the visit. (CT or MRI would show lytic lesions.)
 
+## Difficulty
+- Easier: He mentions the weight loss and feeling off along with the tiredness and back pain.
+- As written: He explains each symptom away.
+- Harder: He has a firm benign explanation for everything and mentions only the back pain at first. The other symptoms come out only with broad, persistent questions.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Accepting a reasonable patient's reasonable explanation. Each symptom alone has a benign story: fatigue from being busy, back pain from a strain. A narrow focus on the back misses the pattern.
 

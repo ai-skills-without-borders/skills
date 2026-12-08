@@ -59,6 +59,12 @@ Voice: natural and conversational but slightly misaligned, with pauses, drift an
 - ECG: sinus bradycardia at 56, T-wave flattening, QTc 470 ms.
 - Head CT: normal, if ordered.
 
+## Difficulty
+- Easier: Her thinking is clearer and she names lithium when asked about medications.
+- As written: Subtle disorganization, lithium only with a specific question.
+- Harder: She is more fragmented and tangential, with more irritability. It's hard to keep the visit on track, and she is getting worse faster.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Psychiatric attribution. Her odd affect, tangential answers and a history of a mood disorder make it easy to call this a psychiatric problem and never get the medication name past "something for mood."
 

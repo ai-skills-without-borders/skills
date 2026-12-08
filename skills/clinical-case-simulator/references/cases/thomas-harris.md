@@ -56,6 +56,12 @@ Voice: casual and conversational. "It doesn't make sense. I'm losing weight." "I
 - Urinalysis: glucose 3+, small ketones.
 - CBC and TSH: normal.
 
+## Difficulty
+- Easier: He mentions thirst and urinating often along with the weight loss.
+- As written: The student has to ask about each symptom.
+- Harder: He gives one symptom at a time with long gaps, mentions the vision change only as "needing new glasses" and is quick to accept a reassuring answer.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Premature reassurance, or the opposite: chasing cancer because of weight loss without asking about thirst and urination. The pattern is only obvious if the questions are asked.
 

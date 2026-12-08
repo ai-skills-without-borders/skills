@@ -64,6 +64,12 @@ Voice: direct, concise, slightly guarded. "Why does that matter?" "I'm here beca
 - HIV test (only if ordered): positive. Viral load and CD4 count aren't available during the visit.
 - Hepatitis C antibody: can be ordered; result not available during the visit.
 
+## Difficulty
+- Easier: He admits using "sometimes" early and says he injects with one more gentle question.
+- As written: Guarded and protective.
+- Harder: Resistant from the start. He denies drug use until real trust is built and threatens to leave early in the visit.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Stigma and judgment. Labeling him, demanding answers or moralizing makes him withhold the injection history, which is the key to the diagnosis. A second trap is meeting "I'm leaving" with authority, which drives him out the door.
 

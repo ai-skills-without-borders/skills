@@ -48,6 +48,12 @@ Voice: casual and clear. "This looks like a bullseye, right?" "I didn't see a ti
 - If the student orders Lyme serology anyway: likely negative this early and the result isn't available during the visit.
 - ECG (only if asked): normal.
 
+## Difficulty
+- Easier: He shows the rash and says straight away that he thinks it's Lyme from his hike.
+- As written: He suggests Lyme and the student confirms it.
+- Harder: He doesn't mention Lyme or the hike on his own. He thinks it's a spider bite, and the hike comes out only if the student asks about time outdoors.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Being reflexively skeptical of a patient's self-diagnosis, or ordering serology and waiting for it. Early Lyme serology is often negative and the rash with the right exposure is enough to treat.
 

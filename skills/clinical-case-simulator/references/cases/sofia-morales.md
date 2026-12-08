@@ -55,6 +55,12 @@ Voice: fast, fluid and emotionally loaded, with long but understandable sentence
 - ECG: normal sinus rhythm at 76, normal intervals (QTc 420 ms), no pre-excitation, no Brugada pattern, no signs of hypertrophy.
 - Echocardiogram, monitor or tilt-table test: not needed; can be ordered, but results aren't available during the visit.
 
+## Difficulty
+- Easier: Her story is emotional but in order, and she describes the warning signs before fainting.
+- As written: Vague and nonlinear.
+- Harder: Her story is noisy and full of fear. She insists her heart was racing before she fainted and asks for every test. The student has to rebuild the timeline.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Emotional salience bias. Her fear and the "racing heart" pull the student toward an arrhythmia or other dangerous cause and an expensive workup, while the plain timeline of a classic faint goes unasked.
 

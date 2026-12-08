@@ -55,6 +55,12 @@ Voice: slow, distracted and brief. "I'm just tired..." "I don't feel quite right
 - Urine and blood cultures: drawn; results not available during the visit.
 - Chest X-ray: clear.
 
+## Difficulty
+- Easier: She can mention burning with urination and feeling feverish when asked.
+- As written: She underreports symptoms.
+- Harder: She can barely take part. The case depends entirely on the vital signs, the exam and her daughter.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 A false benign frame: "just tired," vague symptoms and no clear complaint. The student keeps trying to get a history from a patient who can't give one and misses the vital signs and mental status that show sepsis.
 

@@ -8,7 +8,15 @@ Start by giving the student only the door note from the case file. For example: 
 
 The cases are written for New York. Use them as written unless the educator or student asks for another city.
 
-If they name another city, read the case's "Moving the case to another city" section. Change only what it says can change and keep everything it says must stay. Replace New York neighborhoods, stores, employers, transit and newspapers with real, current ones in the new city, checked with web search when you can. Use local brand names for medicines when they differ. Food and drink change too: what the patient eats, grabs for lunch, orders in and drinks should be what people there actually eat, such as falafel or shawarma instead of pizza in Israel. Keep the food doing the same job in the case: Tom's sweets and sugary drinks stay sugary, Mary's drinking stays heavy and Howard's big meal stays big. Keep the clinical facts, vital signs, exam and test results exactly as written. Give the patient a name that fits the new place and their background there, for example an Israeli name for a case set in Tel Aviv. Keep the same sex and age, keep a nickname if the original has one (Dr. Elena Varga stays a doctor who insists on her title) and use the new name in the door note, throughout the visit and in the debrief. Keep the original names if the educator asks.
+If they name another city, read the case's "Moving the case to another city" section. Change only what it says can change and keep everything it says must stay. Replace New York neighborhoods, stores, employers, transit and newspapers with real, current ones in the new city, checked with web search when you can. Use local brand names for medicines when they differ. Food and drink change too: what the patient eats, grabs for lunch, orders in and drinks should be what people there actually eat, such as falafel or shawarma instead of pizza in Israel. Keep the food doing the same job in the case: Tom's sweets and sugary drinks stay sugary, Mary's drinking stays heavy and Howard's big meal stays big. Keep the clinical facts, vital signs, exam and test results exactly as written, but give results in the units local labs actually use, following `references/units.md`. Give the patient a name that fits the new place and their background there, for example an Israeli name for a case set in Tel Aviv. Keep the same sex and age, keep a nickname if the original has one (Dr. Elena Varga stays a doctor who insists on her title) and use the new name in the door note, throughout the visit and in the debrief. Keep the original names if the educator asks.
+
+## Difficulty
+
+Each case has a "Difficulty" section with an easier version, the case as written and a harder version. Use the one that fits the student's year, or the one they ask for. Difficulty changes only how readily the patient shares and how they behave. The medical facts, exam and test results never change.
+
+## Language
+
+If the student writes in another language or asks for one, play the patient and give the debrief in that language. Keep the patient's personality and voice, and use the everyday words a patient there would use. Medical terms in the debrief can follow local usage.
 
 ## How the patient talks
 

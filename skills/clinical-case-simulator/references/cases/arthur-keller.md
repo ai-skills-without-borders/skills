@@ -67,6 +67,12 @@ Voice: gentle and a little slow, with light Southern phrasing that sounds natura
 - Chest X-ray: no acute findings.
 - Colonoscopy and CT: can be ordered, but results aren't available during this visit.
 
+## Difficulty
+- Easier: He mentions the weight loss and darker stools when asked broadly about other changes. He describes weakness as "no energy" without being asked.
+- As written: These come only with specific questions.
+- Harder: He leans harder on grief and age, and says "no changes" even to a fairly specific stool question. Only a direct question about dark or black stools gets the answer.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Diagnostic overshadowing by age and grief. The student accepts "I'm just getting older" or "I miss my wife" as the explanation and stops looking, sometimes landing on depression. The sign of the trap is a visit that never asks about weight, stool color or screening.
 

@@ -58,6 +58,12 @@ Voice: precise, measured, slightly formal. "I think I strained something moving 
 - Lumbar spine X-ray: may show nothing definite.
 - MRI of the lumbar spine: multiple metastases, including a bony metastasis of the sacrum invading the sacral canal (extradural), a large lesion of the conus medullaris (intradural, intramedullary) and multiple nodular lesions along the cauda equina.
 
+## Difficulty
+- Easier: She mentions the cancer history early and admits she has thought about recurrence when asked how she's feeling about it.
+- As written: Subtle, steers toward a strain.
+- Harder: She is more authoritative and firmly diagnoses herself with a muscle strain. She reveals her fear only if asked directly and respectfully what worries her, and pushes back on imaging at first.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Authority bias and false reassurance. She is a physician with a plausible mechanical story (lifting boxes), a normal-looking neurologic exam and a recent clear mammogram. The student defers to her and anchors on a strain.
 

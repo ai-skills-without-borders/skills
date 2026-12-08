@@ -61,6 +61,12 @@ Voice: slow, hesitant, imprecise. "I just feel... tired." "I feel a little foggy
 - Urine output: about 50 mL over the past 12 hours.
 - Renal ultrasound: can be ordered; normal-sized kidneys, no hydronephrosis.
 
+## Difficulty
+- Easier: He is tired but fairly clear and can say what he ate and drank and what medicines he got. His wife is at the bedside.
+- As written: Fragmented, needs collateral.
+- Harder: He is more confused, gives contradictory answers and can't give a timeline. The nurse and the chart are the only reliable sources.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Treating it as "just AKI" that needs a workup. The student keeps searching for the cause or keeps gathering data while the hyperkalemia, acidosis and uremia go untreated.
 

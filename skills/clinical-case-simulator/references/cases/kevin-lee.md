@@ -52,6 +52,12 @@ Voice: casual, uneasy and brief at first. "I just threw up and saw some blood. I
 - Lipase: normal.
 - Endoscopy: usually not needed urgently. If done, it shows a small linear tear at the gastroesophageal junction that has stopped bleeding.
 
+## Difficulty
+- Easier: He is open about how much he drank and what happened in order.
+- As written: He minimizes the drinking.
+- Harder: He is guarded and embarrassed. He won't say how much he drank without real rapport and is vague about whether the blood came before or after the vomiting.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Two opposite errors. Overreacting by treating it as a variceal bleed, or dismissing it as nothing without checking for signs of a serious bleed. A judgmental alcohol history hides the mechanism.
 

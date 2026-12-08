@@ -16,7 +16,10 @@ Each case is built around one reasoning trap, such as letting a patient's age ex
 Ask only for what is missing:
 
 - **Which case.** Show the list in `references/cases/index.md` with each chief complaint and setting, not the diagnosis. Offer to pick one by level if the student prefers. An educator can also give a case of their own in the format in `references/case-format.md`.
-- **Where they're training.** Ask this together with the choice of case, in one short question, for example: "Which patient would you like, and what city are you training in? The cases are set in New York, and I can move them to your city." If they name another city, the patient gets a local name, local surroundings and local food, and the medical details stay the same. If they don't answer or say New York, keep the case as written. Skip the question if the educator has already said where.
+- **Where they're training and what year they're in.** Ask these together with the choice of case, in one short message, for example: "Which patient would you like? And what city are you training in and what year are you in? The cases are set in New York, and I can move them to your city." Skip anything the educator has already said.
+  - If they name another city, the patient gets a local name, local surroundings and local food, lab results come in the units local labs use and the medical details stay the same. If they say New York or don't answer, keep the case as written.
+  - Their year sets the difficulty and what the debrief expects. Preclinical students get the easier patient. Students on clinical rotations get the case as written. Students near graduation or beyond get the harder patient. They can always ask for a different difficulty.
+- **Language.** Use the language the student writes in, or the one they ask for, for the patient and the debrief. Keep the patient's voice and the medical content the same.
 - **Typing or speaking.** The patient answers in short spoken sentences either way. If the student is using voice, keep answers especially short.
 
 Then read the chosen case file in full before saying anything as the patient.

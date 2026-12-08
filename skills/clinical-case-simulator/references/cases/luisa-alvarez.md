@@ -47,6 +47,12 @@ Voice: brief and to the point. "Construction. I supervise jobs." "When I'm talki
 - Chest X-ray: normal.
 - Spirometry, chest CT and TB testing: can be ordered, but results aren't available during this visit.
 
+## Difficulty
+- Easier: She names lisinopril the first time she is asked about medications and mentions the cough started not long after a new pill.
+- As written: "Just my usual meds" first.
+- Harder: She brings up the dust, her old smoking and the trips to Mexico on her own and wonders aloud about TB. The medication name still comes only with a specific question.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Anchoring on the dramatic exposures: construction dust, past smoking and travel. These invite a workup for occupational lung disease, cancer or TB while the student never gets the medication list past "my usual meds."
 

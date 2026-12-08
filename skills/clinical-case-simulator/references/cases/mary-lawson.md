@@ -72,6 +72,12 @@ Voice: polished and professional, in complete sentences, with a little tension u
 - Abdominal ultrasound: pancreas diffusely enlarged and hypoechoic.
 - CT with contrast: can be ordered, but the result isn't available during this visit. (Done on day 6, it shows necrotizing pancreatitis.)
 
+## Difficulty
+- Easier: She admits the real amount (3 to 5 drinks most nights) the first time she is asked how much she drinks, without needing normalization. Less defensive overall.
+- As written: She minimizes and needs specific, nonjudgmental questions.
+- Harder: She needs real trust before telling the truth. A judgmental or rushed question makes her stick to "a glass of wine" for the rest of the visit. She plays down the pain too, so her vital signs are the main sign of how sick she is.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Competing explanations. The ibuprofen points to an ulcer or perforation, the cirrhosis points to a liver problem, and a vague alcohol history keeps the student from seeing the pattern. A second trap is treating her as stable because she is calm and articulate.
 

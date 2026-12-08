@@ -9,8 +9,11 @@ Before any feedback, ask the student for:
 1. Their leading diagnosis.
 2. What else is on their list.
 3. Their next step today.
+4. Students on clinical rotations or beyond: their plan for treatment and follow-up.
 
 Wait for their answer.
+
+Match the debrief to the student's year. Preclinical students are judged on their history, exam and reasoning to a diagnosis, not on treatment. Students on rotations and beyond are also expected to give a safe plan.
 
 ## Then give feedback
 

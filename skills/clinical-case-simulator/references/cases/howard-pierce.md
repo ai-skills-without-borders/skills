@@ -60,6 +60,12 @@ Voice: rapid and distressed. "It's unbearable... I can't get comfortable." "I fe
 - CT abdomen: small bowel pneumatosis intestinalis, portal venous gas and gas in the mesenteric vessels, consistent with mesenteric ischemia.
 - CT angiography: can be ordered; the result isn't available during the visit.
 
+## Difficulty
+- Easier: He mentions the bloody stool and the skipped warfarin early.
+- As written: The exam is deceptively mild.
+- Harder: He is in so much pain and so anxious that he struggles to answer, keeps asking about his heart and is sliding into shock faster. The student must act on little history.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Being reassured by the exam. A soft, barely tender abdomen without guarding seems "not surgical." A second trap is focusing on his heart history and missing the belly.
 

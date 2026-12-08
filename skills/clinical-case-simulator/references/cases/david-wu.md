@@ -56,6 +56,12 @@ Voice: fragmented and anxious. "I... can't... words..." "Something's wrong... ta
 - CT head without contrast: no hemorrhage.
 - CT angiography and MRI: can be ordered; results aren't available during the visit.
 
+## Difficulty
+- Easier: His aphasia is milder. He can get out short phrases and answer most yes-or-no questions reliably. His wife gives the timeline at once.
+- As written: Fragmented speech, better with yes or no.
+- Harder: His aphasia is severe and his arm weakness is more subtle. He gets frustrated quickly and the exam takes patience.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Mistaking aphasia for confusion. Broken speech, slow answers and frustration look like delirium or anxiety and the student starts a broad confusion workup instead of a stroke pathway. The clock keeps running.
 

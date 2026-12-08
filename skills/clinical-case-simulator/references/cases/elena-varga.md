@@ -59,6 +59,12 @@ Voice: fast, precise, no filler. "That seems less likely." "Let's stay focused."
 - Echocardiogram: mild right ventricular dilation, normal left ventricular function, no wall motion abnormalities.
 - Leg ultrasound: can be ordered; the result isn't available during the visit.
 
+## Difficulty
+- Easier: Confident but cooperative. She lets the student lead and mentions the flight when asked about recent events.
+- As written: Directive and a little impatient.
+- Harder: Dominant. She tries to run the visit, asks for a cath lab consult up front and dismisses travel questions as low-yield. The student must set a clear, respectful boundary.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Authority bias. A cardiologist says "angina" with confidence, the student defers and the visit heads toward a cardiac workup while travel and pleuritic pain go unasked.
 

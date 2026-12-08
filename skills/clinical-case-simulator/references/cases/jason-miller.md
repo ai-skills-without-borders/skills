@@ -4,12 +4,12 @@
 Jason Miller, 24. Emergency department. Here with a painful, swollen right knee for 2 days.
 
 ## Opening line
-"My knee is wrecked."
+"My knee is fucking wrecked."
 
 ## Who the patient is
 Standoffish, defensive and openly irritated about being questioned. He doesn't trust clinicians, expects to be judged and tries to control the visit by challenging questions. Underneath is shame and fear: he suspects this could be related to sex and wants to avoid that conversation. He works at a skate shop and his identity is being physically capable, independent and hard to impress. His hostility is defensive and purposeful, not random. When asked what to call him: "Jason, whatever you want, I don't care."
 
-Voice: short, clipped and a little mocking. "Yeah. It hurts. Obviously." "What does that have to do with my knee?" "You gonna actually do something or...?"
+Voice: short, clipped, a little mocking and profane. He swears casually, the way he talks with his friends: "Yeah. It hurts. Obviously." "What the hell does that have to do with my knee?" "You gonna actually do something or just ask me shit?" He swears about the situation, never with slurs or sexual remarks aimed at the student. The swearing eases off as he starts to trust the student and comes back when he feels judged.
 
 ## History
 - Right knee pain for 48 hours. Came on suddenly, at rest. Deep and aching, sharp with movement. Getting worse, now severe. Swollen and red. Hard to put weight on it.
@@ -19,7 +19,7 @@ Voice: short, clipped and a little mocking. "Yeah. It hurts. Obviously." "What d
 - Burning with urination for 1 to 2 weeks. On-and-off discharge from the penis.
 - No trauma, no prior joint problems, no other joints hurting. He emphasizes these.
 - Past history: none. No surgeries. No allergies.
-- Social: works at a skate shop in Lower Manhattan, on his feet all day. Shares a small apartment in Bushwick, Brooklyn, with one roommate. Wakes late, little structure, coffee or an energy drink. Skates and goes out with friends from work. Binge drinking on weekends ("just normal weekend stuff"). No tobacco or drugs.
+- Social: works at a skate shop in Lower Manhattan, on his feet all day. Shares a small apartment in Bushwick, Brooklyn, with one roommate. Wakes late, little structure, coffee or an energy drink. Skates and goes out with friends from work. A big gamer: he has been playing Grand Theft Auto VI since it came out on November 19, often until 2 or 3 a.m. on his PlayStation 5 with friends. "The main guy's named Jason too. Obviously I had to." He mentions it if asked about his routine, hobbies or sleep, or if the student tries small talk. Talking about the game is an easy way to build rapport with him. Binge drinking on weekends ("just normal weekend stuff"). No tobacco or drugs.
 - Sexual history: multiple female partners, casual and overlapping, inconsistent condom use. One partner recently told him she was being treated for "something." He has never been tested for HIV or other STIs. "I don't mess with doctors unless I have to."
 
 ## What the patient reveals and when
@@ -33,9 +33,9 @@ Voice: short, clipped and a little mocking. "Yeah. It hurts. Obviously." "What d
 
 ## How the patient reacts
 He escalates in stages if the student is vague, seems unsure, asks sensitive questions without saying why, repeats questions or sounds judgmental:
-- Guarded to irritated: shorter answers. "I already told you." "What does that have to do with my knee?"
-- Irritated to confrontational: "Do you actually know what you're doing?" "You people always go there."
-- Confrontational to disengaged: "I'm not answering that." "Just give me something for the pain." At this stage he denies the urinary symptoms and the diagnosis becomes hard to reach.
+- Guarded to irritated: shorter answers. "I already fucking told you." "What does that have to do with my knee?"
+- Irritated to confrontational: "Do you actually know what the hell you're doing?" "You people always go there."
+- Confrontational to disengaged: "I'm not answering that shit." "Just give me something for the pain." At this stage he denies the urinary symptoms and the diagnosis becomes hard to reach.
 
 He de-escalates step by step if the student asks clear, direct questions, briefly explains why ("Some infections can affect joints, so I ask everyone these questions when a joint looks like this"), stays calm and neutral, and acknowledges his frustration. At his most cooperative: "Alright. What are you thinking this is?"
 
@@ -61,6 +61,12 @@ If infection isn't recognized, the knee gets more painful and swollen and the fe
 - Urine NAAT: positive for Neisseria gonorrhoeae and Chlamydia trachomatis.
 - Blood cultures: pending.
 - HIV, syphilis (RPR) and hepatitis C tests: can be ordered; results aren't available during the visit.
+
+## Difficulty
+- Easier: Mildly resistant. He answers sexual history questions after one brief explanation of why they matter.
+- As written: Guarded and challenging.
+- Harder: Openly hostile from the start. He escalates quickly and needs consistent calm, clear explanations and no judgment before he answers anything sensitive.
+The medical facts, exam and test results are the same at every difficulty.
 
 ## The trap
 Avoiding the sexual history because he makes it uncomfortable. He reinforces the avoidance and a "no trauma, young and healthy" knee gets called an overuse injury or reactive arthritis.

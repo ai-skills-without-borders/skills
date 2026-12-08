@@ -51,6 +51,12 @@ Voice: brief and hesitant. "I just haven't been going much." "It feels like I ne
 - CBC: normal.
 - Renal ultrasound (if ordered): bilateral mild hydronephrosis, distended bladder.
 
+## Difficulty
+- Easier: He says right away that he feels the need to go but can't.
+- As written: The student has to ask.
+- Harder: He is more embarrassed and vague. He mentions the long-standing symptoms and the cold medicine only if asked very directly.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Assuming low urine output means the kidneys are failing and starting a workup for kidney disease, without asking whether he feels he needs to go or examining his bladder.
 

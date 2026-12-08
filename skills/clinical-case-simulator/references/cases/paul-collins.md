@@ -61,6 +61,12 @@ Voice: conversational and explanatory. "I don't think it's a heart attack... but
 - Echocardiogram: small pericardial effusion without tamponade, normal wall motion and ejection fraction.
 - CT pulmonary angiogram, stress testing and coronary angiography: can be ordered, but results aren't available during this visit and aren't needed.
 
+## Difficulty
+- Easier: He gives a clean story: pain worse lying flat and with breathing, better leaning forward, after a cold. He mentions the flight only in passing.
+- As written: Lots of detail, some of it misleading.
+- Harder: He stresses his father's heart attack and the flights, says the pain is worse with activity, and asks outright whether it's his heart. The student has to sort the noise.
+The medical facts, exam and test results are the same at every difficulty.
+
 ## The trap
 Overtesting driven by noise. His age, risk factors, father's heart attack and recent flights pull the student toward a full heart attack and clot workup, and the classic pericarditis pattern gets lost. The opposite error is calling it "just the cold" without examining him or reading the ECG.
 
