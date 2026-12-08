@@ -59,6 +59,60 @@
     "source_url": null
   },
   {
+    "name": "clinical-note-coach",
+    "title": "Clinical Note Coach",
+    "version": "0.1.0",
+    "summary": "Teaches medical learners to write clinical notes that tell a clear patient story and show their clinical reasoning, without writing the note for them.",
+    "tasks": [
+      "Teach my students to write notes",
+      "Make a note-writing practice case",
+      "Build a SOAP note exercise",
+      "A rubric for student H&Ps",
+      "Give me feedback on my note",
+      "How do I write an assessment and plan"
+    ],
+    "users": [
+      "educators",
+      "learners"
+    ],
+    "audience": [
+      "Educators",
+      "Learners"
+    ],
+    "inputs": [
+      "Educator: learner stage, note type, setting, the school's note template and rubric if any",
+      "Learner: the coaching brief from their educator and their own draft note"
+    ],
+    "outputs": [
+      "A synthetic practice case and a short transfer case",
+      "Urgent corrections, one or two strengths and up to three developmental points per round. Each point names the…"
+    ],
+    "runs_code": false,
+    "maturity": "draft",
+    "tested_in": {
+      "claude": "untested",
+      "chatgpt": "untested",
+      "gemini": "untested",
+      "copilot": "untested"
+    },
+    "last_tested": null,
+    "used_at": [],
+    "frameworks": [],
+    "origin_institution": "Icahn School of Medicine at Mount Sinai",
+    "derived_from": "New skill",
+    "maintainers": [
+      "Talia H. Swartz, MD, PhD (Icahn School of Medicine at Mount Sinai)"
+    ],
+    "reviewers": [],
+    "license": "CC-BY-4.0",
+    "starter": false,
+    "description": "Coaches medical learners to write better clinical notes on practice cases, without writing the note for them. Covers the H&P, SOAP progress note and assessment and plan, plus discharge summary, transfer-of-care (handoff) note, consult note, admission orders, procedure note, event or cross-cover note, clinic visit note and off-service note. An educator first sets up a practice case, the note type, the rubric and how much help learners get, and approves it. Learners then draft their own note and get questions, hints and focused feedback round by round, with brief teaching when a knowledge gap shows, and finish with a short transfer case. Use when an educator says \"teach my students to write notes\", \"make a note-writing practice case\" or \"a rubric for student H&Ps\", or a learner says \"give me feedback on my note\", \"how do I write an assessment and plan\" or \"check my discharge summary\". For clerkship students by default. Synthetic or educator-prepared teaching cases only.",
+    "zip": "downloads/clinical-note-coach.zip",
+    "zip_flat": "downloads/clinical-note-coach-gemini-copilot.zip",
+    "paste": "paste/clinical-note-coach.md",
+    "source_url": null
+  },
+  {
     "name": "committee-meeting-planner",
     "title": "Committee Meeting Planner",
     "version": "0.1.0",
