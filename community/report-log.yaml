@@ -11,3 +11,8 @@
   last_tested_from: 2026-09
   sentence: 'Used while preparing teaching at The Miriam and Aaron Gutwirth Medical School, Weizmann Institute of Science with Claude, as reported in issue #21.'
   skill: reading-material-generator
+23:
+  added_used_at: mssm
+  institution: mssm
+  sentence: 'Tried in a trial, output not used, at Icahn School of Medicine at Mount Sinai with ChatGPT, as reported in issue #23.'
+  skill: exam-question-writer

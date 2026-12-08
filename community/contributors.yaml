@@ -179,3 +179,9 @@ contributions:
     skill: reading-material-generator
     person: "Amit Shraga"
     link: https://github.com/ai-skills-without-borders/skills/issues/21
+  - date: 2026-12-08
+    type: usage-report
+    institution: mssm
+    skill: exam-question-writer
+    person: "Talia Swartz"
+    link: https://github.com/ai-skills-without-borders/skills/issues/23

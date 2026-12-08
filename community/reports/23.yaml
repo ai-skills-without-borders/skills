@@ -1,0 +1,61 @@
+issue: 23
+date: '2026-12-08'
+skill: exam-question-writer
+institution: mssm
+tool: ChatGPT
+plan: ChatGPTEdu
+use: Trying it out
+task: I asked the AI to review an existing short-answer exam question assessing the application of machine learning to biomedical research. The task was to identify item-writing flaws, evaluate scientific accuracy, clarity, cognitive level, and scoring, and recommend the smallest necessary revisions while preserving the original question's intent. The AI was also expected to provide a grading rubric and model answer, identify acceptable alternative responses, and acknowledge limitations in assessing curricular alignment without the learning objectives or course materials.
+outcome: Not used
+worked: The skill picked up on the ambiguity in how points were allocated and suggested a clearer version of the question without changing what I wanted to assess. I found the grading rubric particularly helpful, especially for a question with multiple acceptable answers. The model answer was scientifically accurate, and I appreciated that it acknowledged the limitations of reviewing a question without access to the course materials.
+didnt: The review was unnecessarily long and identified several issues that I would not consider genuine flaws. For example, it criticized the open-ended nature of the question and the assessment of multiple related competencies, both of which were intentional. It also suggested that students could simply name two algorithms without explaining their choices, even though the original question explicitly asked for an explanation. The revised wording introduced a subtle ambiguity about when the model would be developed versus when predictions would be made. I would have preferred a more concise review that distinguished substantive problems from optional improvements and respected the pedagogical intent of the original question.
+changed: 'I would make targeted changes to the existing skill rather than rewrite it entirely. Its underlying pedagogical framework is strong, but it needs more flexibility, better calibration of criticism, and a distinction between medical school and graduate biomedical education.
+
+
+  Since you are using the paste-in version, you can edit the instructions directly.
+
+  1. Add a section on proportionality
+
+  Insert this immediately before Step 1 — Context.
+
+
+  Proportionality and professional judgment
+
+
+  Scale the depth of the review to the complexity of the question and the severity of its flaws.
+
+
+  Distinguish genuine assessment flaws from optional improvements and intentional pedagogical choices.
+
+
+  Do not manufacture criticisms to satisfy a checklist.
+
+
+  Preserve the educator''s intent, wording, and cognitive demands whenever possible.
+
+
+  Recognize that open-ended questions, multiple defensible answers, and integration of related competencies can be desirable features of graduate and research education.
+
+
+  If an existing question is scientifically accurate, clear, and appropriately constructed, recommend retaining it without revision.
+
+
+  Prioritize scientific accuracy, educational value, and grading reliability over rigid adherence to formatting conventions.
+
+
+  2. Modify the one-objective rule
+
+  The original skill states that every item must assess exactly one objective. This is reasonable for many MCQs but unnecessarily restrictive for constructed-response questions.
+
+
+  Replace that rule with:
+
+  Each item should have a clearly defined primary learning objective. Constructed-response questions may assess multiple related competencies when their integration is intentional and the grading rubric distinguishes the individual components. When learning objectives are unavailable, describe the apparent competency being assessed without inventing objective identifiers or claiming curricular alignment.
+
+
+  3. Modify the flaw-checking process
+
+  The existing skill encourages the AI to report every check for every question'
+again: Maybe
+person: Talia Swartz
+role: MSTP Director
