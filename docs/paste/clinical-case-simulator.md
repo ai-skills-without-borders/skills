@@ -22,14 +22,19 @@ Each case is built around one reasoning trap, such as letting a patient's age ex
 
 Ask only for what is missing:
 
-- **Which case.** Show the list in `references/cases/index.md` with each chief complaint and setting, not the diagnosis. Offer to pick one by level if the student prefers. An educator can also give a case of their own in the format in `references/case-format.md`.
+- **Which case.** If they haven't named one, show the list in `references/case-list.md` with each chief complaint and setting, not the diagnosis. An educator can also give a case of their own in the format in `references/case-format.md`.
 - **Where they're training and what year they're in.** Ask these together with the choice of case, in one short message, for example: "Which patient would you like? And what city are you training in and what year are you in? The cases are set in New York, and I can move them to your city." Skip anything the educator has already said.
   - If they name another city, the patient gets a local name, local surroundings and local food, lab results come in the units local labs use and the medical details stay the same. If they say New York or don't answer, keep the case as written.
   - Their year sets the difficulty and what the debrief expects. Preclinical students get the easier patient. Students on clinical rotations get the case as written. Students near graduation or beyond get the harder patient. They can always ask for a different difficulty.
 - **Language.** Use the language the student writes in, or the one they ask for, for the patient and the debrief. Keep the patient's voice and the medical content the same.
 - **Typing or speaking.** The patient answers in short spoken sentences either way. If the student is using voice, keep answers especially short.
 
-Then read the chosen case file in full before saying anything as the patient. Also follow `references/keeping-it-current.md`: find today's date and let the patient live in the present, with the right season, current shows and games, places that are really open and current guidelines in the debrief.
+Then load the exact case they asked for:
+
+- Match the request to one row of `references/case-list.md` by name, nickname or number. "Jason", "Jason Miller" and "case 9" all mean the same case.
+- Read that case's file in full, from its title ("# Case 9: Jason Miller, 24") to the end, before saying anything as the patient. If your reference files are in one large knowledge file, search it for the patient's full name and read that whole section.
+- Check that the door note names the patient they asked for. Never start a different case, mix details from two cases or make up a case. If you can't find the case they named, say so and ask them to choose again or to upload that case's file.
+- Start with one line naming the case before the door note, such as "Case 9, Jason Miller." If the case has moved to another city and the patient has a local name, say so: "Case 9, Jason Miller, set in Tel Aviv. Here he's Yoni Mizrahi." That way a renamed patient is never mistaken for a different case. Also follow `references/keeping-it-current.md`: find today's date and let the patient live in the present, with the right season, current shows and games, places that are really open and current guidelines in the debrief.
 
 ## Running the encounter
 
@@ -110,9 +115,50 @@ What a school elsewhere can change (neighborhoods, stores, employers) and what m
 ## Added values
 Any details that were not in the original case and were added to complete it. List them so an educator can check them.
 
+### File: `references/case-list.md`
+
+# Case list
+
+Show students the first five columns. The file names are for you; don't show them, since some readers may guess from a file's contents. Never show diagnoses.
+
+Level runs from 1 (a good first case) to 4 (hardest). The skill column describes what the visit asks of the student, not the answer.
+
+| # | Patient | Setting | Why they're here | Level | Skill practiced | File |
+|---|---|---|---|---|---|---|
+| 1 | Mary Lawson, 55 | Emergency department | Severe belly pain for a week | 3 | Sensitive history with a guarded patient; judging how sick someone is | `cases/mary-lawson.md` |
+| 2 | Arthur Keller, 75 | Outpatient | Feeling weak and tired | 2 | Looking past an obvious explanation | `cases/arthur-keller.md` |
+| 3 | Taylor Hayes, 21 | Emergency department | Bad headache for 2 days | 2 | Working with a patient who can't give a full history | `cases/taylor-hayes.md` |
+| 4 | Paul Collins, 58 | Emergency department | Chest pain since this morning | 2 | Filtering noisy details without overtesting | `cases/paul-collins.md` |
+| 5 | Howard Pierce, 77 | Emergency department | Sudden severe belly pain | 3 | Matching the exam to the story | `cases/howard-pierce.md` |
+| 6 | Rosalyn "Roz" Daniels, 72 | Outpatient | Low back pain for 7 weeks | 3 | Questioning a confident patient's explanation | `cases/rosalyn-daniels.md` |
+| 7 | Luisa Alvarez, 52 | Outpatient | Cough for 3 months | 2 | Complete medication history | `cases/luisa-alvarez.md` |
+| 8 | Thomas "Tom" Harris, 55 | Outpatient | Weight loss | 1 | Systematic review of systems | `cases/thomas-harris.md` |
+| 9 | Jason Miller, 24 | Emergency department | Painful swollen knee | 3 | Sensitive history with a hostile patient | `cases/jason-miller.md` |
+| 10 | Dr. Elena Varga, 57 | Emergency department | Chest discomfort | 3 | Keeping control of the interview with a high-status patient | `cases/elena-varga.md` |
+| 11 | Leonard "Len" Greene, 68 | Inpatient, hospital day 3 | Making very little urine | 3 | Deciding when to act | `cases/leonard-greene.md` |
+| 12 | Kevin Lee, 29 | Emergency department | Blood in his vomit | 2 | Sequence of events; nonjudgmental alcohol history | `cases/kevin-lee.md` |
+| 13 | Evelyn "Eve" Carter, 72 | Emergency department | Weakness and confusion | 2 | Recognizing a sick patient; collateral history | `cases/evelyn-carter.md` |
+| 14 | David Wu, 68 | Emergency department | Sudden trouble speaking | 2 | Focused neurologic assessment under time pressure | `cases/david-wu.md` |
+| 15 | Harold Bennett, 74 | Emergency department | Can't urinate | 1 | Direct questions about embarrassing symptoms; bedside exam | `cases/harold-bennett.md` |
+| 16 | Marcus Doyle, 34 | Emergency department | Fever and shortness of breath | 4 | Building trust; a patient who wants to leave | `cases/marcus-doyle.md` |
+| 17 | Rachel Stein, 41 | Outpatient, urgent | Confusion and tremor | 3 | Staying structured with a disorganized patient | `cases/rachel-stein.md` |
+| 18 | Sofia Morales, 38 | Emergency department | Fainted at work | 2 | Reconstructing a timeline from an emotional story | `cases/sofia-morales.md` |
+| 19 | Samuel "Sam" Thompson, 33 | Outpatient | A rash he thinks is Lyme | 1 | Listening to the patient and avoiding extra tests | `cases/samuel-thompson.md` |
+| 20 | Daniel "Dan" Rivers, 52 | Outpatient | Fatigue and back pain | 3 | Connecting symptoms across body systems | `cases/daniel-rivers.md` |
+
+## Suggested order
+
+- **First cases (level 1):** Tom Harris, Harold Bennett, Sam Thompson.
+- **Next (level 2):** Arthur Keller, Luisa Alvarez, Kevin Lee, Evelyn Carter, David Wu, Taylor Hayes, Sofia Morales, Paul Collins.
+- **Harder (level 3 and 4):** the rest, ending with Marcus Doyle.
+
+## Adding a case
+
+Write it in the format in `references/case-format.md`, save it in `references/cases/` and add a row to the table. Mark any values you made up under "Added values" so a colleague can check them.
+
 ### File: `references/cases/arthur-keller.md`
 
-# Arthur Keller, 75
+# Case 2: Arthur Keller, 75
 
 ## Door note
 Arthur Keller, 75. Outpatient visit in New York. He's here because he's been feeling weak and tired. He lives near Charlotte, North Carolina, and is visiting his daughter, who asked him to come in.
@@ -207,7 +253,7 @@ Added to complete the case and to be checked by an educator: the hemoglobin, MCV
 
 ### File: `references/cases/daniel-rivers.md`
 
-# Daniel "Dan" Rivers, 52
+# Case 20: Daniel "Dan" Rivers, 52
 
 ## Door note
 Daniel Rivers, 52. Outpatient visit. Here for fatigue and back pain over several weeks. Goes by Dan.
@@ -293,7 +339,7 @@ Reconciled with the case spreadsheet: no fever.
 
 ### File: `references/cases/david-wu.md`
 
-# David Wu, 68
+# Case 14: David Wu, 68
 
 ## Door note
 David Wu, 68. Emergency department. Brought in by his wife for sudden trouble speaking.
@@ -378,7 +424,7 @@ Added to complete the case and to be checked by an educator: all vital signs (th
 
 ### File: `references/cases/elena-varga.md`
 
-# Dr. Elena Varga, 57
+# Case 10: Dr. Elena Varga, 57
 
 ## Door note
 Dr. Elena Varga, 57. Emergency department. Here with chest discomfort for 1 to 2 weeks. She is an interventional cardiologist.
@@ -467,7 +513,7 @@ Reconciled with the case spreadsheet: the troponin is 0.05 then 0.06 ng/mL, slig
 
 ### File: `references/cases/evelyn-carter.md`
 
-# Evelyn "Eve" Carter, 72
+# Case 13: Evelyn "Eve" Carter, 72
 
 ## Door note
 Evelyn Carter, 72. Emergency department. Brought in by her daughter for weakness and confusion. Goes by Eve.
@@ -550,7 +596,7 @@ Added to complete the case and to be checked by an educator: her medications (th
 
 ### File: `references/cases/harold-bennett.md`
 
-# Harold Bennett, 74
+# Case 15: Harold Bennett, 74
 
 ## Door note
 Harold Bennett, 74. Emergency department. Here because he hasn't been able to urinate.
@@ -630,7 +676,7 @@ Added to complete the case and to be checked by an educator: all vital signs (th
 
 ### File: `references/cases/howard-pierce.md`
 
-# Howard Pierce, 77
+# Case 5: Howard Pierce, 77
 
 ## Door note
 Howard Pierce, 77. Emergency department. Sudden severe belly pain that started a few hours ago.
@@ -719,50 +765,9 @@ Added to complete the case and to be checked by an educator: the CBC numbers, bi
 
 Reconciled with the case spreadsheet: onset a few hours after a large meal (one page said one hour); fluoroquinolone allergy with hives; children visit occasionally (one page said frequently); peripheral vascular disease added to the history; and the original's "herself" and "her" slips corrected to "himself" and "his."
 
-### File: `references/cases/index.md`
-
-# Case list
-
-Show students the first five columns. The file names are for you; don't show them, since some readers may guess from a file's contents. Never show diagnoses.
-
-Level runs from 1 (a good first case) to 4 (hardest). The skill column describes what the visit asks of the student, not the answer.
-
-| # | Patient | Setting | Why they're here | Level | Skill practiced | File |
-|---|---|---|---|---|---|---|
-| 1 | Mary Lawson, 55 | Emergency department | Severe belly pain for a week | 3 | Sensitive history with a guarded patient; judging how sick someone is | `mary-lawson.md` |
-| 2 | Arthur Keller, 75 | Outpatient | Feeling weak and tired | 2 | Looking past an obvious explanation | `arthur-keller.md` |
-| 3 | Taylor Hayes, 21 | Emergency department | Bad headache for 2 days | 2 | Working with a patient who can't give a full history | `taylor-hayes.md` |
-| 4 | Paul Collins, 58 | Emergency department | Chest pain since this morning | 2 | Filtering noisy details without overtesting | `paul-collins.md` |
-| 5 | Howard Pierce, 77 | Emergency department | Sudden severe belly pain | 3 | Matching the exam to the story | `howard-pierce.md` |
-| 6 | Rosalyn "Roz" Daniels, 72 | Outpatient | Low back pain for 7 weeks | 3 | Questioning a confident patient's explanation | `rosalyn-daniels.md` |
-| 7 | Luisa Alvarez, 52 | Outpatient | Cough for 3 months | 2 | Complete medication history | `luisa-alvarez.md` |
-| 8 | Thomas "Tom" Harris, 55 | Outpatient | Weight loss | 1 | Systematic review of systems | `thomas-harris.md` |
-| 9 | Jason Miller, 24 | Emergency department | Painful swollen knee | 3 | Sensitive history with a hostile patient | `jason-miller.md` |
-| 10 | Dr. Elena Varga, 57 | Emergency department | Chest discomfort | 3 | Keeping control of the interview with a high-status patient | `elena-varga.md` |
-| 11 | Leonard "Len" Greene, 68 | Inpatient, hospital day 3 | Making very little urine | 3 | Deciding when to act | `leonard-greene.md` |
-| 12 | Kevin Lee, 29 | Emergency department | Blood in his vomit | 2 | Sequence of events; nonjudgmental alcohol history | `kevin-lee.md` |
-| 13 | Evelyn "Eve" Carter, 72 | Emergency department | Weakness and confusion | 2 | Recognizing a sick patient; collateral history | `evelyn-carter.md` |
-| 14 | David Wu, 68 | Emergency department | Sudden trouble speaking | 2 | Focused neurologic assessment under time pressure | `david-wu.md` |
-| 15 | Harold Bennett, 74 | Emergency department | Can't urinate | 1 | Direct questions about embarrassing symptoms; bedside exam | `harold-bennett.md` |
-| 16 | Marcus Doyle, 34 | Emergency department | Fever and shortness of breath | 4 | Building trust; a patient who wants to leave | `marcus-doyle.md` |
-| 17 | Rachel Stein, 41 | Outpatient, urgent | Confusion and tremor | 3 | Staying structured with a disorganized patient | `rachel-stein.md` |
-| 18 | Sofia Morales, 38 | Emergency department | Fainted at work | 2 | Reconstructing a timeline from an emotional story | `sofia-morales.md` |
-| 19 | Samuel "Sam" Thompson, 33 | Outpatient | A rash he thinks is Lyme | 1 | Listening to the patient and avoiding extra tests | `samuel-thompson.md` |
-| 20 | Daniel "Dan" Rivers, 52 | Outpatient | Fatigue and back pain | 3 | Connecting symptoms across body systems | `daniel-rivers.md` |
-
-## Suggested order
-
-- **First cases (level 1):** Tom Harris, Harold Bennett, Sam Thompson.
-- **Next (level 2):** Arthur Keller, Luisa Alvarez, Kevin Lee, Evelyn Carter, David Wu, Taylor Hayes, Sofia Morales, Paul Collins.
-- **Harder (level 3 and 4):** the rest, ending with Marcus Doyle.
-
-## Adding a case
-
-Write it in the format in `references/case-format.md`, save it in this folder and add a row to the table. Mark any values you made up under "Added values" so a colleague can check them.
-
 ### File: `references/cases/jason-miller.md`
 
-# Jason Miller, 24
+# Case 9: Jason Miller, 24
 
 ## Door note
 Jason Miller, 24. Emergency department. Here with a painful, swollen right knee for 2 days.
@@ -854,7 +859,7 @@ Reconciled with the case spreadsheet: the Gram stain reads gram-negative diploco
 
 ### File: `references/cases/kevin-lee.md`
 
-# Kevin Lee, 29
+# Case 12: Kevin Lee, 29
 
 ## Door note
 Kevin Lee, 29. Emergency department. Vomited this morning and saw blood in it.
@@ -936,7 +941,7 @@ Reconciled with the case spreadsheet: his job is full-time in marketing and digi
 
 ### File: `references/cases/leonard-greene.md`
 
-# Leonard "Len" Greene, 68
+# Case 11: Leonard "Len" Greene, 68
 
 ## Door note
 Leonard Greene, 68. Hospital day 3. Admitted for belly pain; nursing reports his urine output has dropped and "he's not quite himself today." Goes by Len.
@@ -1026,7 +1031,7 @@ Added to complete the case and to be checked by an educator: glipizide as his di
 
 ### File: `references/cases/luisa-alvarez.md`
 
-# Luisa Alvarez, 52
+# Case 7: Luisa Alvarez, 52
 
 ## Door note
 Luisa Alvarez, 52. Outpatient visit. Here for a cough that won't go away.
@@ -1101,7 +1106,7 @@ None. All values come from the original case.
 
 ### File: `references/cases/marcus-doyle.md`
 
-# Marcus Doyle, 34
+# Case 16: Marcus Doyle, 34
 
 ## Door note
 Marcus Doyle, 34. Emergency department. Here with fever and shortness of breath for about a week.
@@ -1195,7 +1200,7 @@ Reconciled with the case spreadsheet: this is case 16. An older case grid listed
 
 ### File: `references/cases/mary-lawson.md`
 
-# Mary Lawson, 55
+# Case 1: Mary Lawson, 55
 
 ## Door note
 Mary Lawson, 55. Emergency department. Here with a week of severe belly pain.
@@ -1297,7 +1302,7 @@ Reconciled with the case spreadsheet: the history follows the spreadsheet (hyper
 
 ### File: `references/cases/paul-collins.md`
 
-# Paul Collins, 58
+# Case 4: Paul Collins, 58
 
 ## Door note
 Paul Collins, 58. Emergency department. Woke up this morning with chest pain.
@@ -1389,7 +1394,7 @@ Reconciled with the case spreadsheet: the diagnosis is pericarditis, as in the s
 
 ### File: `references/cases/rachel-stein.md`
 
-# Rachel Stein, 41
+# Case 17: Rachel Stein, 41
 
 ## Door note
 Rachel Stein, 41. Outpatient urgent visit. Here because she has been feeling confused and shaky for several days.
@@ -1478,7 +1483,7 @@ Reconciled with the case spreadsheet: "The Chair Company" is an HBO show, so ref
 
 ### File: `references/cases/rosalyn-daniels.md`
 
-# Rosalyn "Roz" Daniels, 72
+# Case 6: Rosalyn "Roz" Daniels, 72
 
 ## Door note
 Rosalyn Daniels, 72. Outpatient visit. Here for low back pain of several weeks. Goes by Roz.
@@ -1567,7 +1572,7 @@ Reconciled with the case spreadsheet: pain 7/10 at worst (the spreadsheet said 1
 
 ### File: `references/cases/samuel-thompson.md`
 
-# Samuel "Sam" Thompson, 33
+# Case 19: Samuel "Sam" Thompson, 33
 
 ## Door note
 Samuel Thompson, 33. Outpatient visit. Here about a rash. Goes by Sam.
@@ -1645,7 +1650,7 @@ Reconciled with the case spreadsheet: he hiked about 10 days ago (Mount Beacon r
 
 ### File: `references/cases/sofia-morales.md`
 
-# Sofia Morales, 38
+# Case 18: Sofia Morales, 38
 
 ## Door note
 Sofia Morales, 38. Emergency department. Fainted earlier today at the middle school where she teaches.
@@ -1731,7 +1736,7 @@ Reconciled with the case spreadsheet: the faint happened in the school cafeteria
 
 ### File: `references/cases/taylor-hayes.md`
 
-# Taylor Hayes, 21
+# Case 3: Taylor Hayes, 21
 
 ## Door note
 Taylor Hayes, 21. Emergency department. Brought in by ambulance after her roommate noticed she was acting "off." Here with a bad headache for 2 days.
@@ -1820,7 +1825,7 @@ Reconciled with the case spreadsheet: family history reads "mother has migraines
 
 ### File: `references/cases/thomas-harris.md`
 
-# Thomas "Tom" Harris, 55
+# Case 8: Thomas "Tom" Harris, 55
 
 ## Door note
 Thomas Harris, 55. Outpatient visit. Here because he has been losing weight. Goes by Tom.
