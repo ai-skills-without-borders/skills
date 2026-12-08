@@ -1,5 +1,63 @@
 [
   {
+    "name": "clinical-case-simulator",
+    "title": "Clinical Case Simulator",
+    "version": "0.1.0",
+    "summary": "Plays a patient so students can practice history taking, exam, test ordering and clinical reasoning, then gives a debrief. Comes with 20 cases.",
+    "tasks": [
+      "Practice a patient encounter",
+      "Practice history taking",
+      "Practice clinical reasoning",
+      "Get feedback after a simulated visit",
+      "Add your own teaching case"
+    ],
+    "users": [
+      "learners",
+      "educators"
+    ],
+    "audience": [
+      "Learners",
+      "Educators"
+    ],
+    "inputs": [
+      "Which case to run, or an educator's own case in the same format",
+      "Whether the student is typing or speaking",
+      "The city to set the case in, if not New York"
+    ],
+    "outputs": [
+      "A simulated patient visit",
+      "Exam findings and test results on request",
+      "A debrief on what the student asked, what they missed and the case's reasoning trap",
+      "The diagnosis and teaching points after the student commits to an answer"
+    ],
+    "runs_code": false,
+    "maturity": "draft",
+    "tested_in": {
+      "claude": "untested",
+      "chatgpt": "untested",
+      "gemini": "untested",
+      "copilot": "untested"
+    },
+    "last_tested": null,
+    "used_at": [],
+    "frameworks": [
+      "AAMC Core Entrustable Professional Activities for Entering Residency (EPA 1 and EPA 2)"
+    ],
+    "origin_institution": "Icahn School of Medicine at Mount Sinai",
+    "derived_from": "New skill, built from standardized-patient cases written at Icahn School of Medicine at Mount Sinai",
+    "maintainers": [
+      "Talia H. Swartz, MD, PhD (Icahn School of Medicine at Mount Sinai)"
+    ],
+    "reviewers": [],
+    "license": "CC-BY-4.0",
+    "starter": false,
+    "description": "Plays a patient so a medical or MD-PhD student can practice taking a history, examining, ordering tests and reasoning to a diagnosis, then gives feedback. Use when someone says \"let me practice with a patient\", \"simulate a clinical case\", \"be a standardized patient\", \"I want to practice history taking\", \"run a virtual patient\", \"practice clinical reasoning\" or names one of the cases. The patient answers only what is asked, holds back clues until the student earns them and gives exam findings or test results only on request. At the end the student commits to a diagnosis and next step, then gets a debrief on what they asked well, what they missed and the reasoning trap the case was built around. Comes with 20 cases. Educators can add their own in the same format.",
+    "zip": "downloads/clinical-case-simulator.zip",
+    "zip_flat": "downloads/clinical-case-simulator-gemini-copilot.zip",
+    "paste": "paste/clinical-case-simulator.md",
+    "source_url": null
+  },
+  {
     "name": "clinical-integration-notebooks",
     "title": "Clinical Integration Task Generator",
     "version": "0.1.0",

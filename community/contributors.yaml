@@ -191,3 +191,9 @@ contributions:
     skill: clinical-note-coach
     person: "Talia H. Swartz, MD, PhD"
     link: https://github.com/ai-skills-without-borders/skills/issues/24
+  - date: 2026-12-08
+    type: skill
+    institution: mssm
+    skill: clinical-case-simulator
+    person: "Talia H. Swartz, MD, PhD"
+    link: https://github.com/ai-skills-without-borders/skills/tree/main/skills/clinical-case-simulator

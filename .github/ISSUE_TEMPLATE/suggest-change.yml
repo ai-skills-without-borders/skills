@@ -37,6 +37,7 @@ body:
   attributes:
     label: Skill
     options:
+    - Clinical Case Simulator (clinical-case-simulator)
     - Clinical Integration Task Generator (clinical-integration-notebooks)
     - Clinical Note Coach (clinical-note-coach)
     - Committee Meeting Planner (committee-meeting-planner)

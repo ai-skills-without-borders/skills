@@ -30,6 +30,7 @@ Candidates for a new skill, or an addition to an existing one.
 
 These skills rest mainly on standards and policies (such as funder rules) rather than on teaching principles. Check whether a teaching principle applies, and add it to `guide/principles.yaml`.
 
+- `clinical-case-simulator`
 - `clinical-note-coach`
 - `mstp-t32-planner`
 
@@ -37,6 +38,7 @@ These skills rest mainly on standards and policies (such as funder rules) rather
 
 | Skill | Principles |
 |---|---|
+| `clinical-case-simulator` | 1 |
 | `clinical-integration-notebooks` | 6 |
 | `clinical-note-coach` | 1 |
 | `committee-meeting-planner` | 3 |
