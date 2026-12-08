@@ -9,7 +9,7 @@ What the student sees before walking in: name, age, setting and reason for the v
 The first thing the patient says.
 
 ## Who the patient is
-Personality, mood and voice: how they talk, words they use, accent or dialect if any and how they feel about being here.
+Personality, mood and voice: how they talk, words they use, accent or dialect if any and how they feel about being here. Real places, shows and businesses make a patient feel real, but check that they exist and are current, and mark any company you invent as made up.
 
 ## History
 What the patient knows about their own illness and life, in plain facts. Present illness, past history, medications, allergies, surgeries, family history and social history. Mark anything the patient hides or minimizes at first.

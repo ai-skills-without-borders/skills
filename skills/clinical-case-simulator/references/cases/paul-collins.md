@@ -20,7 +20,7 @@ Voice: conversational and explanatory. "I don't think it's a heart attack... but
 - Past history: hypertension and high cholesterol, both diagnosed 5 years ago. Asthma as a child.
 - Medications: hydrochlorothiazide 25 mg daily, simvastatin 20 mg daily, aspirin 81 mg daily. No allergies. No surgeries.
 - Family: father died of a heart attack at 72. Mother alive and well. No siblings. Son Ethan, 22, healthy.
-- Social: Regional Sales Director at MedAxis Devices, a cardiovascular device company, covering Northeast accounts. On the road most weeks: hotel coffee, back-to-back meetings, client dinners at steakhouses, little water, poor sleep. Lives with his wife Karen, 56, in Rye, Westchester, for about 20 years. Son Ethan is a senior at Boston College. Treadmill 1 to 2 times a week at home, almost none on the road. Tries to eat low-salt.
+- Social: Regional Sales Director at MedAxis Devices, a made-up cardiovascular device company, covering Northeast accounts. On the road most weeks: hotel coffee, back-to-back meetings, client dinners at steakhouses, little water, poor sleep. Lives with his wife Karen, 56, in Rye, Westchester, for about 20 years. Son Ethan is a senior at Boston College. Treadmill 1 to 2 times a week at home, almost none on the road. Tries to eat low-salt.
 - Travel: over the past 2 to 3 weeks, LaGuardia to Chicago to Dallas and back. The last flight, Dallas to New York, was 3 days ago, about 4 hours, working on his laptop the whole time without getting up.
 - Former smoker, half a pack a day from age 20 to 45. Occasional alcohol with clients. No drugs. Sexually active with his wife only.
 

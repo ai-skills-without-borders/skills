@@ -21,7 +21,7 @@ Voice: slow, hesitant, imprecise. "I just feel... tired." "I feel a little foggy
 - No burning, blood in the urine, flank pain or symptoms of blockage.
 - Past history: chronic kidney disease, type 2 diabetes and hypertension.
 - Home medications: lisinopril and glipizide 5 mg daily. In hospital: ibuprofen as needed. No allergies. No surgeries.
-- Social: retired accountant, over 30 years at Kessler & Braun Financial Services in Philadelphia. Lives with his wife Marilyn in a single-story home in Cherry Hill, New Jersey, since the late 1980s. Daughter Rachel, 42, a physical therapist in Haddonfield, visits often. Son David, 38, works in IT in King of Prussia and calls more than he visits. Usual routine: coffee, toast and the Philadelphia Inquirer, errands at ShopRite and CVS, a daily walk, simple dinners with Marilyn. This past week he stopped shopping, cooking and walking. No tobacco or drugs, minimal alcohol.
+- Social: retired accountant, over 30 years at Kessler & Braun Financial Services in Philadelphia (a made-up firm). Lives with his wife Marilyn in a single-story home in Cherry Hill, New Jersey, since the late 1980s. Daughter Rachel, 42, a physical therapist in Haddonfield, visits often. Son David, 38, works in IT in King of Prussia and calls more than he visits. Usual routine: coffee, toast and the Philadelphia Inquirer, errands at ShopRite and CVS, a daily walk, simple dinners with Marilyn. This past week he stopped shopping, cooking and walking. No tobacco or drugs, minimal alcohol.
 
 ## What the patient reveals and when
 - **That he isn't urinating much:** volunteers it vaguely.

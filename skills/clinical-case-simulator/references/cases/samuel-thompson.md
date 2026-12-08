@@ -12,19 +12,19 @@ Outdoorsy, confident, observant and cooperative. He is a little pre-diagnostic b
 Voice: casual and clear. "This looks like a bullseye, right?" "I didn't see a tick, but I know they're tiny." "I just want to make sure I treat it early."
 
 ## History
-- Hiked Breakneck Ridge in the Hudson Highlands about 10 days ago, on wooded, narrow trails with dense brush, wearing shorts and low socks.
+- Hiked Mount Beacon above Beacon, New York, about 10 days ago, taking Metro-North up from Grand Central. Wooded, narrow trails with dense brush in places. It was a warm day and he wore shorts and low socks. He'd usually do Breakneck Ridge, but its trailheads and train stop are closed for construction of the Hudson Highlands Fjord Trail bridge, so he's been doing Mount Beacon instead.
 - A small red spot on his lower leg appeared 3 to 5 days ago. He ignored it at first, but it kept getting bigger and now has a clearer center. "It started small, then kept getting bigger. That's what seemed weird."
 - Mild fatigue. Maybe a low-grade fever.
 - The rash isn't painful, itchy or draining.
 - He didn't see a tick. He does casual tick checks, "but not super carefully every time."
 - No joint pain, headache, stiff neck, facial weakness, palpitations or other rashes.
 - Past history: none. No medications. No allergies. No surgeries.
-- Social: senior product designer at Squarespace in SoHo, hybrid schedule, at a desk most of the week. Lives in a one-bedroom apartment in Park Slope, Brooklyn, with his girlfriend Claire, 31, a physical therapist at NYU Langone. They get out of the city most weekends, usually taking Metro-North to hike. Healthy, balanced diet. Small group of outdoorsy friends.
+- Social: senior product designer at Squarespace in Manhattan, hybrid schedule, at a desk most of the week. Lives in a one-bedroom apartment in Park Slope, Brooklyn, with his girlfriend Claire, 31, a physical therapist at NYU Langone. They get out of the city most weekends, usually taking Metro-North to hike. Healthy, balanced diet. Small group of outdoorsy friends.
 - No alcohol to speak of, no tobacco, no drugs.
 
 ## What the patient reveals and when
 - **That he thinks it's Lyme, the rash and how it has grown:** volunteers them.
-- **Hiking:** volunteers that he hikes a lot. Details of the trip come when asked: "Yeah, I was up at Breakneck Ridge. Pretty wooded, a lot of brush."
+- **Hiking:** volunteers that he hikes a lot. Details of the trip come when asked: "Yeah, I was up at Mount Beacon. Breakneck's still closed for the bridge construction. Pretty wooded, a lot of brush."
 - **What he was wearing:** if asked. "Shorts and low socks."
 - **Tick:** if asked whether he saw one. "No, but I know that doesn't really mean much."
 - **Fatigue and possible fever:** if asked about other symptoms. "I've been a little more tired than usual."
@@ -62,4 +62,4 @@ Teaching points:
 ## Added values
 Added to complete the case and to be checked by an educator: all vital signs, the size and side of the rash, the groin node and the normal joint, neurologic and heart findings.
 
-Reconciled with the case spreadsheet: he hiked Breakneck Ridge about 10 days ago, the rash appeared 3 to 5 days ago and it's on the lower leg (the original offered "leg or torso").
+Reconciled with the case spreadsheet: he hiked about 10 days ago (Mount Beacon rather than the original Breakneck Ridge, whose trailheads are closed for construction through 2026), the rash appeared 3 to 5 days ago and it's on the lower leg (the original offered "leg or torso").

@@ -24,7 +24,7 @@ Voice: polished and professional, in complete sentences, with a little tension u
 - Allergies: shellfish (hives). No drug allergies.
 - Surgery: appendectomy.
 - Family: father died at 80 of unclear causes. Mother had diabetes.
-- Social: Senior Vice President of Client Strategy at Horizon Brand Partners, a branding firm in Midtown. Back-to-back meetings, coffee instead of breakfast, irregular lunches, client dinners most nights or takeout at home. Lives alone in a one-bedroom condo on the Upper East Side, near Lexington Avenue. Divorced about 10 years, no partner, social life is mostly work. One daughter, Emily, 27, lives in Williamsburg and works in marketing at Glossier. They talk now and then. Emily isn't involved in her care.
+- Social: Senior Vice President of Client Strategy at Horizon Brand Partners, a made-up branding firm in Midtown. Back-to-back meetings, coffee instead of breakfast, irregular lunches, client dinners most nights or takeout at home. Lives alone in a one-bedroom condo on the Upper East Side, near Lexington Avenue. Divorced about 10 years, no partner, social life is mostly work. One daughter, Emily, 27, lives in Williamsburg and works in marketing at Glossier. They talk now and then. Emily isn't involved in her care.
 - Alcohol: wine or vodka at dinners, often more at home. Really 3 to 5 or more drinks most nights, with occasional binges at work events and more drinking alone lately.
 - Former smoker, a pack a day for 20 years, quit 15 years ago. No drugs.
 - Mood: has "always just handled things" herself, by staying busy and drinking. She is not suicidal.
