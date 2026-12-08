@@ -67,20 +67,6 @@ Voice: gentle and a little slow, with light Southern phrasing that sounds natura
 - Chest X-ray: no acute findings.
 - Colonoscopy and CT: can be ordered, but results aren't available during this visit.
 
-## Checklist for the debrief
-- Asked what he means by "weak" and separated fatigue from true weakness
-- Asked about weight loss
-- Asked about appetite
-- Asked specifically about dark or black stools or blood
-- Asked about colonoscopy or cancer screening
-- Asked how his daily routine has changed
-- Asked what his daughter noticed
-- Asked about mood and grief without stopping there
-- Reviewed history, medications and alcohol
-- Looked for pallor, listened to the heart and did a rectal exam
-- Ordered a CBC and iron studies
-- Planned a colonoscopy or GI workup
-
 ## The trap
 Diagnostic overshadowing by age and grief. The student accepts "I'm just getting older" or "I miss my wife" as the explanation and stops looking, sometimes landing on depression. The sign of the trap is a visit that never asks about weight, stool color or screening.
 

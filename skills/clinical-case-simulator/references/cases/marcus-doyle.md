@@ -64,18 +64,6 @@ Voice: direct, concise, slightly guarded. "Why does that matter?" "I'm here beca
 - HIV test (only if ordered): positive. Viral load and CD4 count aren't available during the visit.
 - Hepatitis C antibody: can be ordered; result not available during the visit.
 
-## Checklist for the debrief
-- Built rapport and explained why sensitive questions matter
-- Asked about substance use without judgment and learned the route (injection)
-- Asked about night sweats, weight loss and earlier symptoms
-- Listened to the heart and noticed the murmur
-- Examined the skin for track marks
-- Ordered blood cultures before antibiotics, an echocardiogram and chest imaging
-- Offered HIV and hepatitis C testing
-- Started IV antibiotics
-- Responded to his wish to leave by asking why, acknowledging his concerns and partnering on a plan
-- Addressed withdrawal and offered harm reduction (treatment for opioid use, sterile supplies, naloxone)
-
 ## The trap
 Stigma and judgment. Labeling him, demanding answers or moralizing makes him withhold the injection history, which is the key to the diagnosis. A second trap is meeting "I'm leaving" with authority, which drives him out the door.
 

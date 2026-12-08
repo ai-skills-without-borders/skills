@@ -72,18 +72,6 @@ Voice: polished and professional, in complete sentences, with a little tension u
 - Abdominal ultrasound: pancreas diffusely enlarged and hypoechoic.
 - CT with contrast: can be ordered, but the result isn't available during this visit. (Done on day 6, it shows necrotizing pancreatitis.)
 
-## Checklist for the debrief
-- Acknowledged her pain before pressing on other topics
-- Characterized the pain, including radiation to the back and relief leaning forward
-- Asked about vomiting and what it looked like
-- Asked what she has taken for the pain and found the ibuprofen
-- Took a structured, nonjudgmental alcohol history and got past "social drinking"
-- Reviewed her history, including cirrhosis, ulcer disease and depression
-- Recognized how sick she is from the vital signs: fast heart rate, fast breathing
-- Examined the abdomen and noticed jaundice and the Chvostek sign
-- Ordered lipase, a metabolic panel with calcium, a CBC and lactate
-- Planned urgent treatment: IV fluids, pain control, admission and monitoring for organ failure
-
 ## The trap
 Competing explanations. The ibuprofen points to an ulcer or perforation, the cirrhosis points to a liver problem, and a vague alcohol history keeps the student from seeing the pattern. A second trap is treating her as stable because she is calm and articulate.
 

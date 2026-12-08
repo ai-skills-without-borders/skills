@@ -62,17 +62,6 @@ If infection isn't recognized, the knee gets more painful and swollen and the fe
 - Blood cultures: pending.
 - HIV, syphilis (RPR) and hepatitis C tests: can be ordered; results aren't available during the visit.
 
-## Checklist for the debrief
-- Stayed calm and organized when he challenged
-- Explained why sensitive questions matter before asking them
-- Asked directly about burning with urination and about discharge
-- Took a nonjudgmental sexual history, including partners and condom use
-- Asked about recent illness and the antibiotic
-- Examined the knee and the skin and found the petechiae
-- Did or planned arthrocentesis
-- Ordered STI testing, including NAAT, HIV, syphilis and hepatitis C
-- Planned IV ceftriaxone, treatment for chlamydia and partner notification
-
 ## The trap
 Avoiding the sexual history because he makes it uncomfortable. He reinforces the avoidance and a "no trauma, young and healthy" knee gets called an overuse injury or reactive arthritis.
 

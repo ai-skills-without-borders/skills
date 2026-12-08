@@ -51,17 +51,6 @@ Voice: brief and hesitant. "I just haven't been going much." "It feels like I ne
 - CBC: normal.
 - Renal ultrasound (if ordered): bilateral mild hydronephrosis, distended bladder.
 
-## Checklist for the debrief
-- Asked directly whether he feels the urge but can't go
-- Asked about long-standing urinary symptoms: stream, hesitancy, getting up at night
-- Asked about over-the-counter medicines, especially cold remedies
-- Asked about fluid intake
-- Examined the abdomen and found the distended bladder
-- Did a bladder scan or palpated and percussed the bladder
-- Placed a urinary catheter
-- Ordered creatinine and BUN and thought about obstruction before kidney disease
-- Planned follow-up for the prostate and to recheck kidney function
-
 ## The trap
 Assuming low urine output means the kidneys are failing and starting a workup for kidney disease, without asking whether he feels he needs to go or examining his bladder.
 

@@ -26,9 +26,6 @@ Findings by body system, including vital signs. Parts not listed are normal.
 ## Tests
 Results for each test the student might order. Say which tests are not available during the visit. Anything not listed is normal unless stated.
 
-## Checklist for the debrief
-The questions, exam steps and tests a strong student would cover, as short items.
-
 ## The trap
 The reasoning error this case is built to invite. Say what it looks like when a student falls into it.
 

@@ -61,18 +61,6 @@ Voice: slow, hesitant, imprecise. "I just feel... tired." "I feel a little foggy
 - Urine output: about 50 mL over the past 12 hours.
 - Renal ultrasound: can be ordered; normal-sized kidneys, no hydronephrosis.
 
-## Checklist for the debrief
-- Used simple, single questions and sought collateral from the nurse or his wife
-- Asked about urine output and its timeline
-- Reviewed medications and found the ACE inhibitor and the ibuprofen
-- Identified the IV contrast and poor intake
-- Recognized his confusion as possibly uremia
-- Checked potassium and an ECG and recognized hyperkalemia as an emergency
-- Treated hyperkalemia urgently: calcium, insulin with glucose, potassium removal
-- Stopped lisinopril, ibuprofen and glipizide
-- Recognized the indications for dialysis and called nephrology
-- Checked for obstruction with a bladder scan
-
 ## The trap
 Treating it as "just AKI" that needs a workup. The student keeps searching for the cause or keeps gathering data while the hyperkalemia, acidosis and uremia go untreated.
 

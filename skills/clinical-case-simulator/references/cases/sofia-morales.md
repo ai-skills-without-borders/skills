@@ -55,18 +55,6 @@ Voice: fast, fluid and emotionally loaded, with long but understandable sentence
 - ECG: normal sinus rhythm at 76, normal intervals (QTc 420 ms), no pre-excitation, no Brugada pattern, no signs of hypertrophy.
 - Echocardiogram, monitor or tilt-table test: not needed; can be ordered, but results aren't available during the visit.
 
-## Checklist for the debrief
-- Brought structure to the story and reconstructed the timeline
-- Asked what she was doing right before: standing for a long time
-- Asked about warning symptoms: lightheadedness, nausea, sweating, vision dimming
-- Clarified when the racing heart started
-- Asked about recovery, confusion, incontinence and tongue biting
-- Asked about eating, drinking and medications, and found the tirzepatide
-- Asked about exertional fainting and family history of sudden death
-- Checked orthostatic vital signs
-- Ordered an ECG and a pregnancy test
-- Reassured her clearly and gave advice on fluids, meals and warning signs
-
 ## The trap
 Emotional salience bias. Her fear and the "racing heart" pull the student toward an arrhythmia or other dangerous cause and an expensive workup, while the plain timeline of a classic faint goes unasked.
 

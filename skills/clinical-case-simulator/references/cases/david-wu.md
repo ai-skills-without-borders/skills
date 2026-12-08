@@ -56,18 +56,6 @@ Voice: fragmented and anxious. "I... can't... words..." "Something's wrong... ta
 - CT head without contrast: no hemorrhage.
 - CT angiography and MRI: can be ordered; results aren't available during the visit.
 
-## Checklist for the debrief
-- Recognized a focal deficit, not confusion
-- Asked when he was last known well
-- Used his wife for the timeline and his baseline
-- Asked yes-or-no questions he could answer
-- Asked about headache, trauma and seizure
-- Asked about blood thinners
-- Did a focused neurologic exam: speech, face, arm drift, strength
-- Checked a glucose
-- Ordered a CT head without contrast right away
-- Activated the stroke pathway and considered thrombolysis and thrombectomy within the time window
-
 ## The trap
 Mistaking aphasia for confusion. Broken speech, slow answers and frustration look like delirium or anxiety and the student starts a broad confusion workup instead of a stroke pathway. The clock keeps running.
 

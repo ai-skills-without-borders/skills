@@ -59,17 +59,6 @@ Voice: slow, strained and quiet, with pauses mid-sentence. "My head... hurts... 
 - CT head without contrast: no bleeding, mass or hydrocephalus.
 - Lumbar puncture (CSF): cloudy; opening pressure 28 cm H2O; WBC 250 cells/µL with 90% neutrophils; glucose 35% of serum glucose; protein 60 mg/dL; Gram stain shows gram-negative diplococci. Culture (not available during the visit) grows Neisseria meningitidis.
 
-## Checklist for the debrief
-- Recognized early that she is sick: fever, lethargy, confusion
-- Used short, single questions and gave her time to answer
-- Asked about neck pain, fever and light sensitivity
-- Used her roommate for collateral history
-- Examined the neck, did Kernig or Brudzinski, and looked at the skin
-- Found the petechial rash
-- Gave antibiotics (and dexamethasone) without waiting for the CT or lumbar puncture
-- Ordered blood cultures, a lumbar puncture and a head CT if indicated
-- Planned isolation and thought about close contacts who need prophylaxis
-
 ## The trap
 False reassurance. Caffeine withdrawal, a history of mild headaches and a young healthy patient all suggest something benign. The student keeps taking a detailed history from someone who can't give one instead of examining her and treating.
 

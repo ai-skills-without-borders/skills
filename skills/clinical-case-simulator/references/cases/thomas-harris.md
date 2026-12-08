@@ -56,18 +56,6 @@ Voice: casual and conversational. "It doesn't make sense. I'm losing weight." "I
 - Urinalysis: glucose 3+, small ketones.
 - CBC and TSH: normal.
 
-## Checklist for the debrief
-- Asked about appetite alongside the weight loss
-- Asked about thirst
-- Asked about urination, including at night
-- Asked about vision
-- Asked about fatigue
-- Asked about diet and sugary drinks
-- Took a smoking history
-- Noticed the fast heart rate and fast breathing and checked for dehydration
-- Ordered glucose, A1c, a metabolic panel and a urinalysis
-- Assessed for ketoacidosis and planned treatment and follow-up
-
 ## The trap
 Premature reassurance, or the opposite: chasing cancer because of weight loss without asking about thirst and urination. The pattern is only obvious if the questions are asked.
 

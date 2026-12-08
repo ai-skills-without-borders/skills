@@ -55,17 +55,6 @@ Voice: slow, distracted and brief. "I'm just tired..." "I don't feel quite right
 - Urine and blood cultures: drawn; results not available during the visit.
 - Chest X-ray: clear.
 
-## Checklist for the debrief
-- Noticed the abnormal vital signs early and recognized she is sick
-- Recognized the confusion as new, not her baseline
-- Asked her daughter for collateral history
-- Asked directly about urinary symptoms
-- Examined for a source: lungs, abdomen, suprapubic area, flanks, skin
-- Ordered lactate, blood cultures, urinalysis and urine culture
-- Started IV fluids and broad-spectrum antibiotics promptly
-- Held lisinopril and metformin given the low blood pressure and kidney injury
-- Planned admission and reassessment of blood pressure and lactate
-
 ## The trap
 A false benign frame: "just tired," vague symptoms and no clear complaint. The student keeps trying to get a history from a patient who can't give one and misses the vital signs and mental status that show sepsis.
 

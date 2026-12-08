@@ -59,17 +59,6 @@ Voice: natural and conversational but slightly misaligned, with pauses, drift an
 - ECG: sinus bradycardia at 56, T-wave flattening, QTc 470 ms.
 - Head CT: normal, if ordered.
 
-## Checklist for the debrief
-- Kept structure while staying calm and flexible with her style
-- Asked for the name of every medication and found the lithium
-- Asked when her lithium level was last checked
-- Asked about nausea, diarrhea, thirst and how much she has been eating and drinking
-- Asked whether this feels like her past mood episodes
-- Noticed the tremor, slowed thinking and slow heart rate
-- Ordered a lithium level, kidney function and electrolytes, and an ECG
-- Recognized a toxic or metabolic cause rather than a psychiatric one
-- Planned to stop lithium, give IV fluids, monitor and consult nephrology about dialysis
-
 ## The trap
 Psychiatric attribution. Her odd affect, tangential answers and a history of a mood disorder make it easy to call this a psychiatric problem and never get the medication name past "something for mood."
 

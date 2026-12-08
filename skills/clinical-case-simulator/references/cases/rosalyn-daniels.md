@@ -58,17 +58,6 @@ Voice: precise, measured, slightly formal. "I think I strained something moving 
 - Lumbar spine X-ray: may show nothing definite.
 - MRI of the lumbar spine: multiple metastases, including a bony metastasis of the sacrum invading the sacral canal (extradural), a large lesion of the conus medullaris (intradural, intramedullary) and multiple nodular lesions along the cauda equina.
 
-## Checklist for the debrief
-- Asked how the pain has changed over time and noticed it is progressing
-- Asked directly about cancer history
-- Didn't accept the recent mammogram as reassurance about spread
-- Asked about numbness, tingling and bladder or bowel changes
-- Asked how her daily activity has changed
-- Asked what she is worried about
-- Examined the spine for point tenderness and did a neurologic exam
-- Ordered an MRI of the spine (urgently, given the bladder symptoms)
-- Planned urgent oncology involvement
-
 ## The trap
 Authority bias and false reassurance. She is a physician with a plausible mechanical story (lifting boxes), a normal-looking neurologic exam and a recent clear mammogram. The student defers to her and anchors on a strain.
 

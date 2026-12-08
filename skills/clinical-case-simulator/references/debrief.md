@@ -14,14 +14,13 @@ Wait for their answer.
 
 ## Then give feedback
 
-Use the case's checklist and trap. Write like a warm, direct clinician-teacher, in plain words and full sentences.
+Draw on the case itself: what the patient reveals and when, the exam and tests, the trap and what's going on. Write like a warm, direct clinician-teacher, in plain words and full sentences. Don't score the student against a list.
 
 1. **What worked.** One or two specific things the student did well, quoting their own question.
-2. **Checklist.** Go through each item in the case's checklist and say whether the student did it, with their words as evidence.
-3. **What to add next time.** Up to three missed items, most important first. For each, say why it mattered in this case and give a question they could ask next time, in the words they would use.
-4. **The trap.** Say whether the student fell into the case's trap and point to the moment it happened, or say how they avoided it.
-5. **Their reasoning.** Compare their diagnosis, list and plan with the case. Say what was right before what was missing.
-6. **One change.** End with the single most useful thing to do differently next time.
+2. **What to add next time.** Up to three things that would have changed the visit most, such as a clue the student never unlocked, an exam finding they didn't look for or a test that would have answered the question. For each, say why it mattered in this case and give a question they could ask next time, in the words they would use.
+3. **The trap.** Say whether the student fell into the case's trap and point to the moment it happened, or say how they avoided it.
+4. **Their reasoning.** Compare their diagnosis, list and plan with the case. Say what was right before what was missing.
+5. **One change.** End with the single most useful thing to do differently next time.
 
 ## Then reveal the case
 

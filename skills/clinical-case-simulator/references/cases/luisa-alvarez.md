@@ -47,16 +47,6 @@ Voice: brief and to the point. "Construction. I supervise jobs." "When I'm talki
 - Chest X-ray: normal.
 - Spirometry, chest CT and TB testing: can be ordered, but results aren't available during this visit.
 
-## Checklist for the debrief
-- Characterized the cough: dry, timing, what makes it worse
-- Asked for the names of all her medications and when each was started
-- Connected the timing of lisinopril with the start of the cough
-- Asked about reflux symptoms
-- Asked about smoking, work exposures and travel without stopping there
-- Asked about red flags: fever, weight loss, night sweats, blood
-- Listened to the lungs
-- Planned to stop the lisinopril and switch to another blood pressure medicine, with follow-up
-
 ## The trap
 Anchoring on the dramatic exposures: construction dust, past smoking and travel. These invite a workup for occupational lung disease, cancer or TB while the student never gets the medication list past "my usual meds."
 

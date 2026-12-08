@@ -52,18 +52,6 @@ Voice: casual, uneasy and brief at first. "I just threw up and saw some blood. I
 - Lipase: normal.
 - Endoscopy: usually not needed urgently. If done, it shows a small linear tear at the gastroesophageal junction that has stopped bleeding.
 
-## Checklist for the debrief
-- Asked what came first, the vomiting or the blood
-- Asked how much blood and what it looked like
-- Asked about black stools, dizziness or fainting
-- Took a nonjudgmental alcohol history and got the real amount
-- Asked about NSAIDs and known liver disease
-- Checked the vital signs, including orthostatic changes
-- Examined for signs of chronic liver disease
-- Ordered a hemoglobin
-- Judged the bleed as low risk and planned observation, antiemetics and an acid suppressant
-- Talked about alcohol in a way he could hear
-
 ## The trap
 Two opposite errors. Overreacting by treating it as a variceal bleed, or dismissing it as nothing without checking for signs of a serious bleed. A judgmental alcohol history hides the mechanism.
 

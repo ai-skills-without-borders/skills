@@ -48,17 +48,6 @@ Voice: casual and clear. "This looks like a bullseye, right?" "I didn't see a ti
 - If the student orders Lyme serology anyway: likely negative this early and the result isn't available during the visit.
 - ECG (only if asked): normal.
 
-## Checklist for the debrief
-- Listened to his concern and took it seriously
-- Asked about outdoor exposure, where and when
-- Asked how the rash started and changed
-- Asked whether he saw a tick
-- Asked about fever, fatigue, joint pain, nerve symptoms and heart symptoms
-- Examined and measured the rash
-- Recognized erythema migrans as a clinical diagnosis
-- Didn't order unnecessary tests
-- Started antibiotics (doxycycline) and gave advice on tick prevention and warning signs
-
 ## The trap
 Being reflexively skeptical of a patient's self-diagnosis, or ordering serology and waiting for it. Early Lyme serology is often negative and the rash with the right exposure is enough to treat.
 

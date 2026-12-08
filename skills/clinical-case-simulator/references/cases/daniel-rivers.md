@@ -55,18 +55,6 @@ Voice: steady, reflective and a little tired, in medium-length sentences that go
 - Lumbar spine X-ray: mild osteopenia.
 - Serum and urine protein electrophoresis, free light chains, and CT or MRI of the spine: can be ordered; results aren't available during the visit. (CT or MRI would show lytic lesions.)
 
-## Checklist for the debrief
-- Asked how the fatigue and back pain affect daily life
-- Asked directly about appetite and weight loss
-- Asked open-ended questions about how he feels overall
-- Asked about fever, night sweats and neurologic symptoms
-- Didn't accept "I probably strained it" without questioning it
-- Examined for pallor, listened to the heart and examined the back
-- Ordered a CBC, a metabolic panel with calcium and creatinine, and total protein
-- Noticed the gap between total protein and albumin
-- Connected anemia, high calcium, kidney injury and bone pain as one process
-- Planned protein electrophoresis, light chains and imaging, with referral to hematology
-
 ## The trap
 Accepting a reasonable patient's reasonable explanation. Each symptom alone has a benign story: fatigue from being busy, back pain from a strain. A narrow focus on the back misses the pattern.
 

@@ -59,18 +59,6 @@ Voice: fast, precise, no filler. "That seems less likely." "Let's stay focused."
 - Echocardiogram: mild right ventricular dilation, normal left ventricular function, no wall motion abnormalities.
 - Leg ultrasound: can be ordered; the result isn't available during the visit.
 
-## Checklist for the debrief
-- Addressed her by the name she asked for
-- Set a respectful boundary and kept control of the interview
-- Completed a structured history despite pressure
-- Asked whether breathing affects the pain
-- Asked about shortness of breath
-- Asked about recent travel and immobility specifically
-- Noticed the fast heart rate and breathing
-- Built a differential that included pulmonary embolism alongside acute coronary syndrome
-- Ordered a D-dimer and CT pulmonary angiogram
-- Explained the reasoning to her clearly and planned anticoagulation
-
 ## The trap
 Authority bias. A cardiologist says "angina" with confidence, the student defers and the visit heads toward a cardiac workup while travel and pleuritic pain go unasked.
 

@@ -61,19 +61,6 @@ Voice: conversational and explanatory. "I don't think it's a heart attack... but
 - Echocardiogram: small pericardial effusion without tamponade, normal wall motion and ejection fraction.
 - CT pulmonary angiogram, stress testing and coronary angiography: can be ordered, but results aren't available during this visit and aren't needed.
 
-## Checklist for the debrief
-- Characterized the pain: sharp, worse lying flat and with deep breaths, better leaning forward
-- Asked about the recent viral illness
-- Asked about recent flights and immobility and dealt with that risk directly
-- Reviewed cardiac risk factors and family history
-- Listened for a friction rub, with him leaning forward
-- Read the ECG as diffuse ST elevation with PR depression, not a heart attack pattern
-- Ordered troponin and inflammatory markers
-- Used a low-cost step, such as a D-dimer, to address the clot question instead of jumping to CT
-- Ordered an echocardiogram to look for an effusion
-- Avoided tests the findings didn't call for and explained the reasoning to him
-- Planned treatment with an NSAID or high-dose aspirin plus colchicine, and considered admission because of the fever
-
 ## The trap
 Overtesting driven by noise. His age, risk factors, father's heart attack and recent flights pull the student toward a full heart attack and clot workup, and the classic pericarditis pattern gets lost. The opposite error is calling it "just the cold" without examining him or reading the ECG.
 

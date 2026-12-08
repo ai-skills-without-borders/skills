@@ -60,16 +60,6 @@ Voice: rapid and distressed. "It's unbearable... I can't get comfortable." "I fe
 - CT abdomen: small bowel pneumatosis intestinalis, portal venous gas and gas in the mesenteric vessels, consistent with mesenteric ischemia.
 - CT angiography: can be ordered; the result isn't available during the visit.
 
-## Checklist for the debrief
-- Recognized shock from the vital signs
-- Noticed that the pain is far worse than the exam suggests
-- Asked about bloody stool
-- Connected atrial fibrillation with stopped or erratic warfarin
-- Asked about medication adherence and INR checks without blame
-- Reviewed vascular history: peripheral vascular disease, bypass, family history
-- Ordered lactate and CT imaging
-- Started resuscitation and called surgery urgently
-
 ## The trap
 Being reassured by the exam. A soft, barely tender abdomen without guarding seems "not surgical." A second trap is focusing on his heart history and missing the belly.
 
