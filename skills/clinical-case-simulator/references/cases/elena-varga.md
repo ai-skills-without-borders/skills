@@ -1,4 +1,4 @@
-# Dr. Elena Varga, 57
+# Case 10: Dr. Elena Varga, 57
 
 ## Door note
 Dr. Elena Varga, 57. Emergency department. Here with chest discomfort for 1 to 2 weeks. She is an interventional cardiologist.

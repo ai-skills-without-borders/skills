@@ -1,4 +1,4 @@
-# Thomas "Tom" Harris, 55
+# Case 8: Thomas "Tom" Harris, 55
 
 ## Door note
 Thomas Harris, 55. Outpatient visit. Here because he has been losing weight. Goes by Tom.

@@ -1,4 +1,4 @@
-# Howard Pierce, 77
+# Case 5: Howard Pierce, 77
 
 ## Door note
 Howard Pierce, 77. Emergency department. Sudden severe belly pain that started a few hours ago.

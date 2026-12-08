@@ -1,4 +1,4 @@
-# Daniel "Dan" Rivers, 52
+# Case 20: Daniel "Dan" Rivers, 52
 
 ## Door note
 Daniel Rivers, 52. Outpatient visit. Here for fatigue and back pain over several weeks. Goes by Dan.

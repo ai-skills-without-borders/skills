@@ -1,4 +1,4 @@
-# Taylor Hayes, 21
+# Case 3: Taylor Hayes, 21
 
 ## Door note
 Taylor Hayes, 21. Emergency department. Brought in by ambulance after her roommate noticed she was acting "off." Here with a bad headache for 2 days.
