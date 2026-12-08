@@ -1,0 +1,44 @@
+# Skill card — see GOVERNANCE.md for field meanings and maturity levels
+name: clinical-case-simulator
+title: Clinical Case Simulator
+version: 0.1.0
+summary: Plays a patient so students can practice history taking, exam, test ordering and clinical reasoning, then gives a debrief. Comes with 20 cases.
+tasks:
+- Practice a patient encounter
+- Practice history taking
+- Practice clinical reasoning
+- Get feedback after a simulated visit
+- Add your own teaching case
+users:
+- learners
+- educators
+audience:
+- Learners
+- Educators
+inputs:
+- Which case to run, or an educator's own case in the same format
+- Whether the student is typing or speaking
+- The city to set the case in, if not New York
+outputs:
+- A simulated patient visit
+- Exam findings and test results on request
+- A debrief on what the student asked, what they missed and the case's reasoning trap
+- The diagnosis and teaching points after the student commits to an answer
+runs_code: false
+maturity: draft
+tested_in:
+  claude: untested
+  chatgpt: untested
+  gemini: untested
+  copilot: untested
+last_tested: null
+used_at: []
+frameworks:
+- AAMC Core Entrustable Professional Activities for Entering Residency (EPA 1 and EPA 2)
+origin_institution: Icahn School of Medicine at Mount Sinai
+derived_from: New skill, built from standardized-patient cases written at Icahn School of Medicine at Mount Sinai
+maintainers:
+- Talia H. Swartz, MD, PhD (Icahn School of Medicine at Mount Sinai)
+reviewers: []
+license: CC-BY-4.0
+starter: false
