@@ -57,7 +57,6 @@ tools:
   - At the top, click **Skills**.
   - Click **Create**, then **Upload**, choose the ZIP for Gemini and Copilot, and click **Open**.
   - Review the skill, then click **Create**.
-  note: If your sidebar shows **Switch to Spark Skills** instead of Customize, open it and use **Create → Upload**.
   sources:
   - [Gemini Apps Help (skills), "https://support.google.com/gemini/answer/17094296"]
   - [Gemini Apps Help (importing skills), "https://support.google.com/gemini/answer/18977944"]

@@ -238,3 +238,31 @@ body.notes .slide.on .sl-notes { display: none; }
 .chat-h { font-size: 22px; }
 .slide h2 { max-width: 32ch; } .k-beforeafter h2 { margin-bottom: 22px; } .vd-opts span { display: block; }
 .vd-opts span { display: inline-block; width: 50%; }
+
+/* Before/after slide: same markup as the site's example (see style.css), sized for the screen */
+.ex-slide { display: grid; gap: 14px; }
+.ex-slide .ex-two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.ex-slide .ex-card { border-radius: 14px; padding: 16px 22px; display: flex; flex-direction: column; gap: 10px; }
+.ex-slide .ex-card.off { background: var(--white, #fff); border: 1px solid var(--rule); }
+.ex-slide .ex-card.on { background: var(--ink); color: #fff; }
+.ex-slide .ex-tag { display: inline-block; font-weight: 700; font-size: 17px; padding: 3px 12px; border-radius: 6px; margin-bottom: 4px; }
+.ex-slide .ex-tag.y { background: var(--marker); color: var(--ink); }
+.ex-slide .ex-tag.g { background: #e3e9ee; color: var(--ink); }
+.ex-slide .ex-sum { margin: 0; font-size: 19px; }
+.ex-slide .ex-qb { background: #f1f4f6; border-radius: 10px; padding: 12px 18px; color: var(--ink); }
+.ex-slide .ex-card.on .ex-qb { background: #fff; }
+.ex-slide .ex-q { font-weight: 700; font-size: 20px; margin: 0 0 4px; }
+.ex-slide .ex-opts { list-style: none; margin: 0; padding: 0; font-size: 18px; line-height: 1.35; }
+.ex-slide .ex-opts li { display: grid; grid-template-columns: 1.7em 1fr; }
+.ex-slide .ex-opts b { font-weight: 400; }
+.ex-slide .ex-verd { border-radius: 10px; padding: 10px 14px; display: flex; gap: 12px; margin-top: auto; color: var(--ink); font-size: 17px; line-height: 1.35; }
+.ex-slide .ex-verd p { margin: 0; }
+.ex-slide .ex-verd.bad { background: #fbeceb; } .ex-slide .ex-verd.bad b { color: #a3341b; }
+.ex-slide .ex-verd.ok { background: #e7f4ee; } .ex-slide .ex-verd.ok b { color: #22785a; }
+.ex-slide .ex-ico { flex: none; width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #fff; background: #a3341b; font-weight: 700; }
+.ex-slide .ex-verd.ok .ex-ico { background: #22785a; }
+.ex-slide .ex-take { background: #e6eef5; border-radius: 14px; padding: 12px 22px; display: flex; gap: 20px; align-items: center; }
+.ex-slide .ex-take h3 { margin: 0; font-size: 21px; white-space: nowrap; display: flex; gap: 10px; align-items: center; }
+.ex-slide .ex-target { width: 32px; height: 32px; }
+.ex-slide .ex-take p { margin: 0; font-size: 19px; border-left: 2px solid var(--ink); padding-left: 20px; }
+.ex-slide .ex-take strong, .ex-slide .ex-take b { background: var(--marker); padding: 0 5px; border-radius: 4px; }

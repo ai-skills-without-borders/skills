@@ -443,33 +443,33 @@ slides:
     to improve it, without and with the Exam Question Writer skill.'
 - kind: beforeafter
   title: The same request, without and with the skill
+  # The home page and the Try page show this same example (workshops.before_after_html), with the question from
+  # the slide before and the plain-language list below.
+  wrong:
+  - '"NOT" is easy to miss, so students who know the answer can still get it wrong.'
+  - Option C is much longer than the others, which hints that it's the answer.
+  - '"All of the above" can''t be right here, so it gives students a free pass.'
+  - The choices aren't written the same way, so C stands out.
   left:
     title: Without the skill
-    lines:
-    - 'Issues: negative wording, "All of the above", and option C is much longer than the others.'
-    - 'Revised: **Which hormone is produced by the kidney?**'
-    - A. Erythropoietin ✓  B. Insulin  C. Glucagon  D. Cortisol
-    marks:
-    - Changed what the question tests, without asking
-    - No objective, no check of the answer against a source
+    summary: Rewrites the question, but changes what it tests.
+    stem: Which hormone is produced by the kidney?
+    options: [Erythropoietin, Insulin, Glucagon, Cortisol]
+    verdict: This is a different question. It tests one hormone, not what the kidney does.
   right:
     title: With the skill
-    lines:
-    - 'Before I revise it: is this formative or summative? Which objective does it test? What source should the
-      key agree with?'
-    - 'Flaw check: 4 failed (negative stem, "All of the above", longest-option cue, mixed option forms).'
-    - Minimal fix, same objective. Key checked against **your lecture 4**.
-    marks:
-    - Asks before changing anything
-    - Names each flaw against a checklist
-    - Keeps the objective, checks the key
-  still: 'Still not right: the new lead-in fails the cover-the-options test. The skill flags it; you choose the
-    fix.'
+    summary: Asks what you want to test first, then fixes the wording and keeps the same goal.
+    stem: Which of these is a function of the kidney?
+    options: [Production of bile, Production of erythropoietin, Production of insulin, Storage of glycogen]
+    verdict: Still tests what the kidney does, and all four options match, so none gives the answer away. The answer
+      is checked against your lecture.
+  takeaway: '**The skill** helps you improve the wording of a question without changing what you meant to test, so
+    the final question is clear, fair, and still yours.'
   source: Illustrative, written from the skill's instructions. Run both requests yourself before the session and
     show your own outputs.
   notes: 'Show your own two runs; prepare them the day before. This slide is an illustration of what to look for,
-    not a recorded run. Point at the three marks on the right, then at the bottom line: the skill doesn''t make
-    the output right, it makes the gaps visible. Ask: which of these differences would matter most for your exams?'
+    not a recorded run. Read the two verdicts aloud, then the takeaway. Ask: which of these differences would matter
+    most for your exams?'
 - kind: quotes
   title: 'Why: three lines in the skill made the difference'
   points:

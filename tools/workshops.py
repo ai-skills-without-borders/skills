@@ -224,19 +224,41 @@ def handouts_html(w, gh):
     return "".join(h)
 
 
+TARGET_ICON = ('<svg class="ex-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+               'stroke-linejoin="round" aria-hidden="true"><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M12 7a5 5 0 1 0 5 5"/>'
+               '<path d="M13 3.055a9 9 0 1 0 7.941 7.945"/><path d="M15 6v3h3l3 -3h-3v-3l-3 3"/><path d="M15 9l-3 3"/></svg>')
+
+
+def _ex_question(stem, options):
+    opts = "".join(f"<li><b>{chr(65 + k)}.</b> <span>{e(o)}</span></li>" for k, o in enumerate(options))
+    return f'<p class="ex-q">{e(stem)}</p><ol class="ex-opts">{opts}</ol>'
+
+
+def ex_cards(s, root=""):
+    """The two results side by side, then the takeaway: shared by the site pages and the browser slides."""
+    def card(d, on):
+        tag, verd, mark, word = ("y", "ok", "✓", "Better:") if on else ("g", "bad", "✕", "Problem:")
+        return (f'<div class="ex-card {"on" if on else "off"}"><div><span class="ex-tag {tag}">{e(d["title"])}</span>'
+                f'<p class="ex-sum">{inline(d["summary"], root)}</p></div>'
+                f'<div class="ex-qb">{_ex_question(d["stem"], d["options"])}</div>'
+                f'<div class="ex-verd {verd}"><span class="ex-ico" aria-hidden="true">{mark}</span>'
+                f'<p><b>{word}</b> {inline(d["verdict"], root)}</p></div></div>')
+    return (f'<div class="ex-two">{card(s["left"], False)}{card(s["right"], True)}</div>'
+            f'<div class="ex-take"><h3>{TARGET_ICON}Key takeaway</h3><p>{inline(s["takeaway"], root)}</p></div>')
+
+
 def before_after_html(root=""):
-    """The before/after comparison from the beginners' deck, as a block for ordinary pages (one source for both)."""
+    """The flawed question, what's wrong with it, and the two rewrites, as a block for ordinary pages.
+    One source with the beginners' deck: the "item" and "beforeafter" slides of using-skills.yaml."""
     w = next(x for x in load() if x["id"] == "using-skills")
     s = next(x for x in w["slides"] if x["kind"] == "beforeafter")
     item = next(x for x in w["slides"] if x["kind"] == "item")["item"]
-    def side(d, c):
-        lines = "".join(f"<p>{inline(x, root)}</p>" for x in d["lines"])
-        marks = "".join(f"<li>{e(m)}</li>" for m in d["marks"])
-        return f'<div class="ba2 {c}"><h3>{e(d["title"])}</h3><div class="ba2-out">{lines}</div><ol class="ba2-marks">{marks}</ol></div>'
-    opts = "".join(f"<li>{chr(65 + k)}. {e(o)}</li>" for k, o in enumerate(item["options"]))
-    return (f'<div class="ba2-q"><span class="ba2-label">The question</span><p><b>{e(item["stem"])}</b></p><ol class="ba2-opts">{opts}</ol></div>'
-            f'<div class="ba2-grid">{side(s["left"], "l")}{side(s["right"], "r")}</div>'
-            f'<p class="ba2-still">{inline(s["still"], root)}</p><p class="ba2-src">{e(s["source"].split(". ")[0])}. Outputs vary between runs and tools.</p>')
+    wrong = "".join(f"<li>{inline(x, root)}</li>" for x in s["wrong"])
+    return (f'<div class="ex"><div class="ex-top"><div class="ex-orig"><span class="ex-tag y">Original question</span>'
+            f'{_ex_question(item["stem"], item["options"])}</div>'
+            f'<div class="ex-wrong"><h3><span class="ex-ico" aria-hidden="true">✕</span>What\'s wrong with this question?</h3>'
+            f'<ul>{wrong}</ul></div></div>{ex_cards(s, root)}'
+            f'<p class="ex-src">{e(s["source"].split(". ")[0])}. Outputs vary between runs and tools.</p></div>')
 
 
 PLAN_JS = """<script>
@@ -279,12 +301,7 @@ def slide_body(w, s, k, gh):
         return head + (f'<div class="sl-item"><p class="q">{e(it["stem"])}{tag("stem")}</p><ol class="opts">{opts}</ol></div>'
                        f'<p class="sl-foot-note">{inline(s["text"], root, gh)}</p>')
     if kind == "beforeafter":
-        def side(d, c):
-            lines = "".join(f"<p>{inline(x, root, gh)}</p>" for x in d["lines"])
-            marks = "".join(f"<li>{e(m)}</li>" for m in d["marks"])
-            return f'<div class="ba {c}"><h3>{e(d["title"])}</h3><div class="ba-out">{lines}</div><ol class="ba-marks">{marks}</ol></div>'
-        return head + (f'<div class="sl-ba">{side(s["left"], "l")}{side(s["right"], "r")}</div>'
-                       f'<p class="ba-still">{inline(s["still"], root, gh)}</p><p class="sl-src">{e(s["source"])}</p>')
+        return head + f'<div class="ex ex-slide">{ex_cards(s, root)}</div><p class="sl-src">{e(s["source"])}</p>'
     if kind == "quotes":
         q = "".join(f"<li>{inline(p, root, gh)}</li>" for p in pts)
         return head + f'<ol class="sl-quotes">{q}</ol><p class="sl-foot-note">{inline(s["text"], root, gh)}</p>'

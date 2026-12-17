@@ -758,28 +758,11 @@ details.more > summary { cursor: pointer; font-weight: 700; }
 @media (max-width: 860px) { .use-ways { grid-template-columns: 1fr; } }
 
 /* home, 2.0: before / after */
-.ba2-q { background: var(--white); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 20px; max-width: 820px; }
-.ba2-label { display: inline-block; font-size: .8rem; font-weight: 700; background: var(--marker); border-radius: 5px; padding: 1px 8px; margin-bottom: 6px; }
-.ba2-q p { margin: 0 0 6px; }
-.ba2-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: .95rem; }
-.ba2-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; }
-.ba2 { border-radius: 12px; padding: 18px 20px; min-width: 0; }
-.ba2.l { background: var(--white); border: 1px solid var(--rule); }
-.ba2.r { background: var(--ink); color: var(--white); }
-.ba2 h3 { margin: 0 0 8px; font-size: 1.05rem; }
-.ba2-out { font-size: .95rem; border-left: 3px solid var(--rule); padding-left: 12px; }
-.ba2.r .ba2-out { border-color: rgba(255,255,255,.35); }
-.ba2-out p { margin: 0 0 6px; }
-.ba2-marks { margin: 12px 0 0; padding-left: 22px; font-weight: 700; font-size: .95rem; display: grid; gap: 2px; }
-.ba2.l .ba2-marks { color: #8a3b12; }
-.ba2.r .ba2-marks { color: var(--marker); }
-.ba2-still { margin: 14px 0 0; background: var(--marker-soft); border-radius: 8px; padding: 10px 14px; max-width: 820px; }
-.ba2-src { margin: 8px 0 0; font-size: .85rem; color: var(--ink-soft); font-style: italic; }
 .commit3 { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .commit3 li { border-top: 2px solid var(--ink); padding-top: 10px; }
 .commit3 b { display: block; margin-bottom: 4px; }
 .paths.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 860px) { .ba2-grid, .commit3, .paths.three { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .commit3, .paths.three { grid-template-columns: 1fr; } }
 .try-steps { list-style: none; counter-reset: t; padding: 0; margin: 0; display: grid; gap: 30px; max-width: 900px; }
 .try-steps > li { counter-increment: t; position: relative; padding-left: 58px; }
 .try-steps > li::before { content: counter(t); position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--white); display: grid; place-items: center; font-weight: 700; }
@@ -847,3 +830,47 @@ details.more > summary { cursor: pointer; font-weight: 700; }
 .report dt { color: var(--ink-soft); font-size: .82rem; font-weight: 700; margin-top: 8px; }
 .report dd { margin: 2px 0 0; }
 .report dd p { margin: 0 0 6px; }
+
+/* The before/after example (home and Try pages; same markup on the beginners' slides). Built by
+   workshops.before_after_html from using-skills.yaml. */
+.ex { display: grid; gap: 16px; }
+.ex-tag { display: inline-block; font-weight: 700; font-size: .9rem; padding: 3px 11px; border-radius: 6px; margin-bottom: 8px; }
+.ex-tag.y { background: var(--marker); color: var(--ink); }
+.ex-tag.g { background: #e3e9ee; color: var(--ink); }
+.ex-q { font-weight: 700; font-size: 1.08rem; margin: 0 0 6px; }
+.ex-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.ex-opts li { display: grid; grid-template-columns: 1.7em 1fr; }
+.ex-opts b { font-weight: 400; }
+.ex-top { display: grid; grid-template-columns: 1.25fr 1fr; background: var(--white); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+.ex-orig { padding: 20px 24px; }
+.ex-wrong { background: #fbeceb; padding: 20px 24px; }
+.ex-wrong h3 { color: #a3341b; font-size: 1.15rem; margin: 0 0 8px; display: flex; gap: 10px; align-items: center; }
+.ex-wrong ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.ex-ico { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #fff; background: #a3341b; font-weight: 700; font-size: .95rem; }
+.ex-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.ex-card { border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.ex-card.off { background: var(--white); border: 1px solid var(--rule); }
+.ex-card.on { background: var(--ink); color: var(--white); }
+.ex-sum { margin: 0; }
+.ex-card.on .ex-sum { color: #e8eef3; }
+.ex-qb { background: #f1f4f6; border-radius: 8px; padding: 14px 18px; }
+.ex-card.on .ex-qb { background: var(--white); color: var(--ink); }
+.ex-verd { border-radius: 8px; padding: 12px 16px; display: flex; gap: 12px; align-items: flex-start; margin-top: auto; color: var(--ink); }
+.ex-verd p { margin: 0; }
+.ex-verd.bad { background: #fbeceb; }
+.ex-verd.bad b { color: #a3341b; }
+.ex-verd.ok { background: #e7f4ee; }
+.ex-verd.ok b { color: #22785a; }
+.ex-verd.ok .ex-ico { background: #22785a; }
+.ex-take { background: #e6eef5; border-radius: 12px; padding: 18px 26px; display: flex; gap: 22px; align-items: center; }
+.ex-take h3 { margin: 0; font-size: 1.2rem; white-space: nowrap; display: flex; gap: 12px; align-items: center; }
+.ex-target { width: 38px; height: 38px; flex: none; }
+.ex-take p { margin: 0; font-size: 1.08rem; border-left: 2px solid var(--ink); padding-left: 22px; }
+.ex-take strong, .ex-take b { background: var(--marker); padding: 0 5px; border-radius: 4px; }
+.ex-src { margin: 0; font-size: .85rem; color: var(--ink-soft); font-style: italic; }
+@media (max-width: 760px) {
+  .ex-top, .ex-two { grid-template-columns: 1fr; }
+  .ex-orig, .ex-wrong, .ex-card { padding: 16px 18px; }
+  .ex-take { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px 18px; }
+  .ex-take p { border-left: 0; padding-left: 0; }
+}

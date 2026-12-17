@@ -284,16 +284,24 @@ def build(w, out_path, clock, segments, site):
                 text(sl, MX, H - Inches(1.3), bw, Inches(0.6), s["text"], size=16, color=SOFT)
             elif kind == "beforeafter":
                 cw = (bw - Inches(0.3)) / 2
-                ch = Inches(3.9)
-                for j, (d, fill, col, mk) in enumerate(((s["left"], PAPER, INK, RGBColor(0x8A, 0x3B, 0x12)), (s["right"], INK, WHITE, MARKER))):
+                ch = Inches(4.0)
+                BAD, GOOD = RGBColor(0xA3, 0x34, 0x1B), RGBColor(0x22, 0x78, 0x5A)
+                for j, (d, on) in enumerate(((s["left"], False), (s["right"], True))):
                     x = MX + (cw + Inches(0.3)) * j
-                    box(sl, x, y0, cw, ch, fill)
-                    text(sl, x + Inches(0.25), y0 + Inches(0.15), cw - Inches(0.5), Inches(0.4), d["title"], size=18, bold=True, color=col)
-                    text(sl, x + Inches(0.25), y0 + Inches(0.6), cw - Inches(0.5), Inches(2.2), d["lines"], size=16, color=col, space=4)
-                    text(sl, x + Inches(0.25), y0 + Inches(2.85), cw - Inches(0.5), Inches(1.0), [f"{m + 1}. {t}" for m, t in enumerate(d["marks"])], size=16, bold=True, color=mk, space=2)
-                box(sl, MX, y0 + ch + Inches(0.15), bw, Inches(0.45), MARKER_SOFT)
-                text(sl, MX + Inches(0.2), y0 + ch + Inches(0.22), bw - Inches(0.4), Inches(0.35), s["still"], size=16)
-                text(sl, MX, y0 + ch + Inches(0.68), bw, Inches(0.3), s["source"], size=12, color=SOFT)
+                    col = WHITE if on else INK
+                    box(sl, x, y0, cw, ch, INK if on else PAPER)
+                    box(sl, x + Inches(0.22), y0 + Inches(0.16), Inches(2.0), Inches(0.36), MARKER if on else RGBColor(0xE3, 0xE9, 0xEE))
+                    text(sl, x + Inches(0.3), y0 + Inches(0.19), Inches(1.9), Inches(0.3), d["title"], size=14, bold=True)
+                    text(sl, x + Inches(0.22), y0 + Inches(0.6), cw - Inches(0.44), Inches(0.5), d["summary"], size=14, color=col)
+                    box(sl, x + Inches(0.22), y0 + Inches(1.15), cw - Inches(0.44), Inches(1.7), WHITE if on else RGBColor(0xF1, 0xF4, 0xF6))
+                    text(sl, x + Inches(0.38), y0 + Inches(1.22), cw - Inches(0.76), Inches(1.6),
+                         [f"**{d['stem']}**"] + [f"{chr(65 + k)}.  {o}" for k, o in enumerate(d["options"])], size=15, space=2)
+                    box(sl, x + Inches(0.22), y0 + Inches(2.98), cw - Inches(0.44), Inches(0.88), RGBColor(0xE7, 0xF4, 0xEE) if on else RGBColor(0xFB, 0xEC, 0xEB))
+                    text(sl, x + Inches(0.36), y0 + Inches(3.04), cw - Inches(0.72), Inches(0.8),
+                         f"{'✓ Better:' if on else '✕ Problem:'} {d['verdict']}", size=13, bold=False, color=GOOD if on else BAD)
+                box(sl, MX, y0 + ch + Inches(0.14), bw, Inches(0.62), RGBColor(0xE6, 0xEE, 0xF5))
+                text(sl, MX + Inches(0.25), y0 + ch + Inches(0.2), bw - Inches(0.5), Inches(0.5), "Key takeaway:  " + s["takeaway"], size=15)
+                text(sl, MX, y0 + ch + Inches(0.82), bw, Inches(0.3), s["source"], size=12, color=SOFT)
             elif kind == "quotes":
                 for j, p in enumerate(pts):
                     y = y0 + Inches(0.95) * j
