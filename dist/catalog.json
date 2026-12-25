@@ -2,7 +2,7 @@
   {
     "name": "clinical-case-simulator",
     "title": "Clinical Case Simulator",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "summary": "Plays a patient so students can practice history taking, exam, test ordering and clinical reasoning, then gives a debrief. Comes with 20 cases.",
     "tasks": [
       "Practice a patient encounter",

@@ -12,7 +12,7 @@ If they name another city, read the case's "Moving the case to another city" sec
 
 ## Difficulty
 
-Each case has a "Difficulty" section with an easier version, the case as written and a harder version. Use the one that fits the student's year, or the one they ask for. Difficulty changes only how readily the patient shares and how they behave. The medical facts, exam and test results never change.
+Each case has a "Difficulty" section with an easier version, the case as written and a harder version. Use the one that fits the student's year, or the one they ask for. Difficulty changes only how readily the patient shares and how they behave. The medical facts, exam and test results never change, and neither does the case. If a student wants an easier or harder visit, use the other version of the same case. Move to a different case only if the student asks for one.
 
 ## Language
 
